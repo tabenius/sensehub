@@ -1,0 +1,7 @@
+[
+  {"at_ms": 0, "pin": 18, "level": 0},
+  {"at_ms": 100, "pin": 18, "level": 1},
+  {"at_ms": 200, "pin": 18, "level": 0},
+  {"at_ms": 300, "pin": 18, "level": 1},
+  {"at_ms": 400, "pin": 18, "level": 0}
+]

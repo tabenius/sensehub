@@ -1,0 +1,1216 @@
+{
+  "formatVersion": 1,
+  "scope": "emulator build environment, not shipped firmware",
+  "archives": [
+    {
+      "name": "esp-rom-elfs",
+      "version": "20241011",
+      "url": "https://github.com/espressif/esp-rom-elfs/releases/download/20241011/esp-rom-elfs-20241011.tar.gz",
+      "sha256": "921f000164a421c7628fbfee55b173384aafaa51883adc65cd27bf9b0af9e9a9",
+      "filename": "esp-rom-elfs-20241011.tar.gz"
+    },
+    {
+      "name": "esp32ulp-elf",
+      "version": "2.38_20240113",
+      "url": "https://github.com/espressif/binutils-gdb/releases/download/esp32ulp-elf-2.38_20240113/esp32ulp-elf-2.38_20240113-linux-amd64.tar.gz",
+      "sha256": "d13a808365b78465fa6591636dfbbb9604d9d15a397c3d9cd22626d54828ac2c",
+      "filename": "esp32ulp-elf-2.38_20240113-linux-amd64.tar.gz"
+    },
+    {
+      "name": "libgcrypt20",
+      "version": "1.12.4-2",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/libg/libgcrypt20/libgcrypt20_1.12.4-2_amd64.deb",
+      "sha256": "e2736abceb853d036da0eb0e9f93992dcd31636fe667ef3372d203f53fe30d9c",
+      "filename": "libgcrypt20_1.12.4-2_amd64.deb"
+    },
+    {
+      "name": "libgcrypt20-dev",
+      "version": "1.12.4-2",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/libg/libgcrypt20/libgcrypt20-dev_1.12.4-2_amd64.deb",
+      "sha256": "17b631c431581518c051a8e20c418d5eccd06eed0ab888e1ab78f2a1cc2b6538",
+      "filename": "libgcrypt20-dev_1.12.4-2_amd64.deb"
+    },
+    {
+      "name": "libgio-2.0-dev",
+      "version": "2.90.0-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libgio-2.0-dev_2.90.0-1_amd64.deb",
+      "sha256": "8dcd85fafe5e0a925a5b885dea9a574e5999efe18ddcf933dff10186cac70b44",
+      "filename": "libgio-2.0-dev_2.90.0-1_amd64.deb"
+    },
+    {
+      "name": "libglib2.0-0t64",
+      "version": "2.90.0-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libglib2.0-0t64_2.90.0-1_amd64.deb",
+      "sha256": "9757d41c83fea6c45aec01a63fb94d962d8311db87fde6efba9cd83e0c2422f5",
+      "filename": "libglib2.0-0t64_2.90.0-1_amd64.deb"
+    },
+    {
+      "name": "libglib2.0-dev",
+      "version": "2.90.0-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libglib2.0-dev_2.90.0-1_amd64.deb",
+      "sha256": "4af5d25b92badd8355df6974596338a4d06119e1623f937b305001538fc39528",
+      "filename": "libglib2.0-dev_2.90.0-1_amd64.deb"
+    },
+    {
+      "name": "libglib2.0-dev-bin",
+      "version": "2.90.0-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libglib2.0-dev-bin_2.90.0-1_amd64.deb",
+      "sha256": "dad0403d4dc142a17f22e3b04a8c95f9dd4f03b723b808b4537cbb4d6d29c28e",
+      "filename": "libglib2.0-dev-bin_2.90.0-1_amd64.deb"
+    },
+    {
+      "name": "libgpg-error-dev",
+      "version": "1.61-5",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/libg/libgpg-error/libgpg-error-dev_1.61-5_amd64.deb",
+      "sha256": "9c6550fb6eb4bd1381c24ee372defb33b6515d50663c5368390d3fc1fa29a84b",
+      "filename": "libgpg-error-dev_1.61-5_amd64.deb"
+    },
+    {
+      "name": "libgpg-error0",
+      "version": "1.61-5",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/libg/libgpg-error/libgpg-error0_1.61-5_amd64.deb",
+      "sha256": "ef307016953fca2d257786cb323ad7c3b8b84fe9e17a64c9adeaae5d5a434d30",
+      "filename": "libgpg-error0_1.61-5_amd64.deb"
+    },
+    {
+      "name": "libpcre2-8-0",
+      "version": "10.48-3",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/p/pcre2/libpcre2-8-0_10.48-3_amd64.deb",
+      "sha256": "b146e5b3ee63262f2d50cf431878f2304a4262edd287f3257fdfaa4b734a36be",
+      "filename": "libpcre2-8-0_10.48-3_amd64.deb"
+    },
+    {
+      "name": "libpcre2-dev",
+      "version": "10.48-3",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/p/pcre2/libpcre2-dev_10.48-3_amd64.deb",
+      "sha256": "9e7067b3cb1dd652610e2c0566454dbeed96369460393668569c2c0e94108110",
+      "filename": "libpcre2-dev_10.48-3_amd64.deb"
+    },
+    {
+      "name": "libpixman-1-0",
+      "version": "0.46.4-1+b2",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/p/pixman/libpixman-1-0_0.46.4-1+b2_amd64.deb",
+      "sha256": "8e47613699da340db9f3ac5ff1d4554994506626e83f7cc87d9445d7d7a5f7d9",
+      "filename": "libpixman-1-0_0.46.4-1+b2_amd64.deb"
+    },
+    {
+      "name": "libpixman-1-dev",
+      "version": "0.46.4-1+b2",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/p/pixman/libpixman-1-dev_0.46.4-1+b2_amd64.deb",
+      "sha256": "19376c2ebf15bad2b5ed9faadbb40e338750d6d47e1205aa5fb74cec406626cd",
+      "filename": "libpixman-1-dev_0.46.4-1+b2_amd64.deb"
+    },
+    {
+      "name": "libslirp-dev",
+      "version": "4.9.5-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/libs/libslirp/libslirp-dev_4.9.5-1_amd64.deb",
+      "sha256": "a13cd242799f4d3d39df946be5c5f224bb69cc80723fb576fdf82a254bba1494",
+      "filename": "libslirp-dev_4.9.5-1_amd64.deb"
+    },
+    {
+      "name": "libslirp0",
+      "version": "4.9.5-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/libs/libslirp/libslirp0_4.9.5-1_amd64.deb",
+      "sha256": "3fad48bcc3830a8d236678042e246121cfac26931311874d0a69f862dd82e5d3",
+      "filename": "libslirp0_4.9.5-1_amd64.deb"
+    },
+    {
+      "name": "libsysprof-capture-4-dev",
+      "version": "51.0-1",
+      "architecture": "amd64",
+      "url": "https://http.kali.org/kali/pool/main/s/sysprof/libsysprof-capture-4-dev_51.0-1_amd64.deb",
+      "sha256": "a29ec8eda241b17210c98dd37c63a793d58d195be1719731ee6b03b254774073",
+      "filename": "libsysprof-capture-4-dev_51.0-1_amd64.deb"
+    },
+    {
+      "name": "openocd-esp32",
+      "version": "v0.12.0-esp32-20250707",
+      "url": "https://github.com/espressif/openocd-esp32/releases/download/v0.12.0-esp32-20250707/openocd-esp32-linux-amd64-0.12.0-esp32-20250707.tar.gz",
+      "sha256": "766293bd7a08900d3536f87a0a7ade960f07266f16e4147f95ca5ce4e15d4c5d",
+      "filename": "openocd-esp32-linux-amd64-0.12.0-esp32-20250707.tar.gz"
+    },
+    {
+      "name": "xtensa-esp-elf",
+      "version": "esp-14.2.0_20241119",
+      "url": "https://github.com/espressif/crosstool-NG/releases/download/esp-14.2.0_20241119/xtensa-esp-elf-14.2.0_20241119-x86_64-linux-gnu.tar.xz",
+      "sha256": "e3e6dcf3d275c3c9ab0e4c8a9d93fd10e7efc035d435460576c9d95b4140c676",
+      "filename": "xtensa-esp-elf-14.2.0_20241119-x86_64-linux-gnu.tar.xz"
+    },
+    {
+      "name": "xtensa-esp-elf-gdb",
+      "version": "16.2_20250324",
+      "url": "https://github.com/espressif/binutils-gdb/releases/download/esp-gdb-v16.2_20250324/xtensa-esp-elf-gdb-16.2_20250324-x86_64-linux-gnu.tar.gz",
+      "sha256": "27b58ab12248e04277c4fdc74038cf0a001d5142df091ab94939ad35053738fd",
+      "filename": "xtensa-esp-elf-gdb-16.2_20250324-x86_64-linux-gnu.tar.gz"
+    }
+  ],
+  "python": {
+    "bootstrap": [
+      {
+        "name": "attrs",
+        "version": "26.1.0",
+        "metadata_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+        "requires": []
+      },
+      {
+        "name": "cmake",
+        "version": "3.30.9",
+        "metadata_sha256": "0a36862c9a66ca24e167b491f68600b0830bb235bc859b4df65e93e267d30517",
+        "requires": [
+          "importlib_metadata>=1.4; python_version < \"3.8\""
+        ]
+      },
+      {
+        "name": "distlib",
+        "version": "0.4.3",
+        "metadata_sha256": "6c988f8c23faa0ef8734f6863b32976d65f5851333161e8a8df3d80fc57e080d",
+        "requires": []
+      },
+      {
+        "name": "filelock",
+        "version": "3.32.7",
+        "metadata_sha256": "8ca3e60f5144b556a3e5ed85cdf45ad708f28f1358be397ce9b052d8b450a363",
+        "requires": []
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.25.1",
+        "metadata_sha256": "31f83c1579e46e1af62269cefa5d83534ef155f3ee21914f7881bbd544bc125c",
+        "requires": [
+          "attrs>=22.2.0",
+          "jsonschema-specifications>=2023.03.6",
+          "referencing>=0.28.4",
+          "rpds-py>=0.7.1",
+          "fqdn; extra == 'format'",
+          "idna; extra == 'format'",
+          "isoduration; extra == 'format'",
+          "jsonpointer>1.13; extra == 'format'",
+          "rfc3339-validator; extra == 'format'",
+          "rfc3987; extra == 'format'",
+          "uri-template; extra == 'format'",
+          "webcolors>=1.11; extra == 'format'",
+          "fqdn; extra == 'format-nongpl'",
+          "idna; extra == 'format-nongpl'",
+          "isoduration; extra == 'format-nongpl'",
+          "jsonpointer>1.13; extra == 'format-nongpl'",
+          "rfc3339-validator; extra == 'format-nongpl'",
+          "rfc3986-validator>0.1.0; extra == 'format-nongpl'",
+          "rfc3987-syntax>=1.1.0; extra == 'format-nongpl'",
+          "uri-template; extra == 'format-nongpl'",
+          "webcolors>=24.6.0; extra == 'format-nongpl'"
+        ]
+      },
+      {
+        "name": "jsonschema-specifications",
+        "version": "2025.9.1",
+        "metadata_sha256": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d",
+        "requires": [
+          "referencing>=0.31.0"
+        ]
+      },
+      {
+        "name": "ninja",
+        "version": "1.13.0",
+        "metadata_sha256": "8d76fc4e382cedcd22bcaeaa748af39b3fa7931b72442396d15cb181659d0a4e",
+        "requires": []
+      },
+      {
+        "name": "pip",
+        "version": "25.3",
+        "metadata_sha256": "2a1ba0725e7d236fbe2d5c50a4fff9c9e3fe34ca494f2cebde5c45c3791379d3",
+        "requires": []
+      },
+      {
+        "name": "platformdirs",
+        "version": "4.13.1",
+        "metadata_sha256": "da6bdcb4923830ef4d26a956f52dd313fcb5f23be5170b20622ae9440877c1e9",
+        "requires": []
+      },
+      {
+        "name": "referencing",
+        "version": "0.37.0",
+        "metadata_sha256": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a",
+        "requires": [
+          "attrs>=22.2.0",
+          "rpds-py>=0.7.0",
+          "typing-extensions>=4.4.0; python_version < '3.13'"
+        ]
+      },
+      {
+        "name": "rpds-py",
+        "version": "2026.9.1",
+        "metadata_sha256": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
+        "requires": []
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "requires": []
+      },
+      {
+        "name": "virtualenv",
+        "version": "20.35.3",
+        "metadata_sha256": "3b2e44750cc1e4f08c92c422c40e6e881bed9679f05553db91e7e9da54f5528c",
+        "requires": [
+          "distlib<1,>=0.3.7",
+          "filelock<4,>=3.12.2",
+          "importlib-metadata>=6.6; python_version < '3.8'",
+          "platformdirs<5,>=3.9.1",
+          "typing-extensions>=4.13.2; python_version < '3.11'",
+          "furo>=2023.7.26; extra == 'docs'",
+          "proselint>=0.13; extra == 'docs'",
+          "sphinx!=7.3,>=7.1.2; extra == 'docs'",
+          "sphinx-argparse>=0.4; extra == 'docs'",
+          "sphinxcontrib-towncrier>=0.2.1a0; extra == 'docs'",
+          "towncrier>=23.6; extra == 'docs'",
+          "covdefaults>=2.3; extra == 'test'",
+          "coverage-enable-subprocess>=1; extra == 'test'",
+          "coverage>=7.2.7; extra == 'test'",
+          "flaky>=3.7; extra == 'test'",
+          "packaging>=23.1; extra == 'test'",
+          "pytest-env>=0.8.2; extra == 'test'",
+          "pytest-freezer>=0.4.8; (platform_python_implementation == 'PyPy' or platform_python_implementation == 'GraalVM' or (platform_python_implementation == 'CPython' and sys_platform == 'win32' and python_version >= '3.13')) and extra == 'test'",
+          "pytest-mock>=3.11.1; extra == 'test'",
+          "pytest-randomly>=3.12; extra == 'test'",
+          "pytest-timeout>=2.1; extra == 'test'",
+          "pytest>=7.4; extra == 'test'",
+          "setuptools>=68; extra == 'test'",
+          "time-machine>=2.10; (platform_python_implementation == 'CPython') and extra == 'test'"
+        ]
+      }
+    ],
+    "esp-idf": [
+      {
+        "name": "annotated-types",
+        "version": "0.8.0",
+        "metadata_sha256": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298",
+        "requires": []
+      },
+      {
+        "name": "argcomplete",
+        "version": "3.7.2",
+        "metadata_sha256": "4026c68df050b923c0ac92bbbbd34248b341daeeedfc3d3f234979667f4e958a",
+        "requires": [
+          "coverage; extra == 'test'",
+          "mypy; extra == 'test'",
+          "pexpect; extra == 'test'",
+          "ruff; extra == 'test'",
+          "wheel; extra == 'test'"
+        ]
+      },
+      {
+        "name": "bitarray",
+        "version": "3.12.2",
+        "metadata_sha256": "2bba68e631816c4ba099147c84e31f84bc4008a1d7834fbe057d7f0c95bfc4c4",
+        "requires": []
+      },
+      {
+        "name": "bitstring",
+        "version": "4.4.0",
+        "metadata_sha256": "4b0a399c2d177faa62a8acab8a82de1219c15d49a60d5ec8558564ed61c13721",
+        "requires": [
+          "bitarray<4.0,>=3.0.0",
+          "tibs<0.6,>=0.5.6"
+        ]
+      },
+      {
+        "name": "certifi",
+        "version": "2026.7.22",
+        "metadata_sha256": "ef5af1638fbb23676ac3c5777dfcfc2cd9c348fe4172ed5ba3d277655b248090",
+        "requires": []
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1",
+        "metadata_sha256": "558bafb9093a8e790175d9ecff9688382981d744877dad86fd6770db0f4dc918",
+        "requires": [
+          "pycparser; implementation_name != \"PyPy\""
+        ]
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.2",
+        "metadata_sha256": "89ce6362bb7be88558f4be99a98f5d1b4da93d19cd0323e5ee0bac05cf883dfb",
+        "requires": []
+      },
+      {
+        "name": "click",
+        "version": "8.1.8",
+        "metadata_sha256": "589b50eae192db26cb7ef504e2f0b45c884806be32146c23acc051d9f88243e4",
+        "requires": [
+          "colorama; platform_system == 'Windows'",
+          "importlib-metadata; python_version < '3.8'"
+        ]
+      },
+      {
+        "name": "colorama",
+        "version": "0.4.6",
+        "metadata_sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc",
+        "requires": []
+      },
+      {
+        "name": "construct",
+        "version": "2.10.70",
+        "metadata_sha256": "e632d261149e2e6a54fccaade80b99fc43e9fa8f0c9f637f7bd24394fe6c8872",
+        "requires": [
+          "arrow ; extra == 'extras'",
+          "cloudpickle ; extra == 'extras'",
+          "cryptography ; extra == 'extras'",
+          "lz4 ; extra == 'extras'",
+          "numpy ; extra == 'extras'",
+          "ruamel.yaml ; extra == 'extras'"
+        ]
+      },
+      {
+        "name": "cryptography",
+        "version": "44.0.3",
+        "metadata_sha256": "3761c2c9b00b0b2fb96a40a757d7302d5cf2ecc58ec4aed44bbdf64598529cec",
+        "requires": [
+          "cffi >=1.12 ; platform_python_implementation != 'PyPy'",
+          "bcrypt >=3.1.5 ; extra == 'ssh'",
+          "nox >=2024.4.15 ; extra == 'nox'",
+          "nox[uv] >=2024.3.2 ; python_version >= '3.8' and extra == 'nox'",
+          "cryptography-vectors ==44.0.3 ; extra == 'test'",
+          "pytest >=7.4.0 ; extra == 'test'",
+          "pytest-benchmark >=4.0 ; extra == 'test'",
+          "pytest-cov >=2.10.1 ; extra == 'test'",
+          "pytest-xdist >=3.5.0 ; extra == 'test'",
+          "pretend >=0.7 ; extra == 'test'",
+          "certifi >=2024 ; extra == 'test'",
+          "pytest-randomly ; extra == 'test-randomorder'",
+          "sphinx >=5.3.0 ; extra == 'docs'",
+          "sphinx-rtd-theme >=3.0.0 ; python_version >= '3.8' and extra == 'docs'",
+          "pyenchant >=3 ; extra == 'docstest'",
+          "readme-renderer >=30.0 ; extra == 'docstest'",
+          "sphinxcontrib-spelling >=7.3.1 ; extra == 'docstest'",
+          "build >=1.0.0 ; extra == 'sdist'",
+          "ruff >=0.3.6 ; extra == 'pep8test'",
+          "mypy >=1.4 ; extra == 'pep8test'",
+          "check-sdist ; python_version >= '3.8' and extra == 'pep8test'",
+          "click >=8.0.1 ; extra == 'pep8test'"
+        ]
+      },
+      {
+        "name": "ecdsa",
+        "version": "0.19.2",
+        "metadata_sha256": "c0a5fc4c1adcc37bfb1cf466881e09cd0680524369c87a8094a71fac758bdf92",
+        "requires": [
+          "six>=1.9.0",
+          "gmpy; extra == \"gmpy\"",
+          "gmpy2; extra == \"gmpy2\""
+        ]
+      },
+      {
+        "name": "esp-coredump",
+        "version": "1.17.2",
+        "metadata_sha256": "840d147f6dbeae7c9b2126d3230bb9cefaae82400ac6ee8339780359010ea572",
+        "requires": [
+          "construct~=2.10",
+          "pygdbmi>=0.9.0.2",
+          "esptool",
+          "esp-pylib[cli]>=1.1.4",
+          "click<9",
+          "rich-click",
+          "rich",
+          "pre-commit; extra == \"dev\"",
+          "commitizen; extra == \"dev\"",
+          "czespressif>=1.3.1; extra == \"dev\"",
+          "coverage[toml]; extra == \"test\"",
+          "pytest; extra == \"test\""
+        ]
+      },
+      {
+        "name": "esp-idf-diag",
+        "version": "0.2.0",
+        "metadata_sha256": "068109070a43cf4571ba2f2a18c7274dbc29682d867c0555d71f18fd0d87e94d",
+        "requires": [
+          "PyYAML",
+          "rich",
+          "pre-commit; extra == \"dev\"",
+          "commitizen; extra == \"dev\"",
+          "czespressif>=1.3.1; extra == \"dev\"",
+          "pytest; extra == \"dev\""
+        ]
+      },
+      {
+        "name": "esp-idf-kconfig",
+        "version": "2.5.4",
+        "metadata_sha256": "ad4ba09e00d0f8396a476b4404d5486a4597107f053907ca72482fd2d068575b",
+        "requires": [
+          "windows-curses ; sys_platform == \"win32\" and python_version < \"3.13\"",
+          "windows-curses >=2.4.1 ; sys_platform == \"win32\" and python_version >= \"3.13\"",
+          "commitizen ; extra == 'dev'",
+          "pre-commit ; extra == 'dev'",
+          "pexpect ; extra == 'dev'",
+          "pyparsing ; extra == 'dev'",
+          "pytest ; extra == 'dev'",
+          "esp-docs ~=1.5 ; extra == 'docs'"
+        ]
+      },
+      {
+        "name": "esp-idf-monitor",
+        "version": "1.10.0",
+        "metadata_sha256": "e54e49b97ce44c8f74c5ee365cc9aa3d2b631fb54efee8c9c4bfbeb3a3139489",
+        "requires": [
+          "pyserial>=3.3",
+          "esp-coredump~=1.2",
+          "esp-idf-panic-decoder~=1.4",
+          "pyelftools",
+          "esp-pylib[cli,serial]>=1.1.1",
+          "rich",
+          "rich-click",
+          "pre-commit; extra == \"dev\"",
+          "czespressif; python_version >= \"3.9\" and extra == \"dev\"",
+          "coverage[toml]; extra == \"dev\"",
+          "esp-pylib[ide]; python_version >= \"3.8\" and extra == \"ide\"",
+          "websocket-client; python_version < \"3.8\" and extra == \"ide\"",
+          "SimpleWebSocketServer; extra == \"target-test\"",
+          "pytest; extra == \"target-test\"",
+          "pytest_embedded; extra == \"target-test\"",
+          "pytest_embedded_idf; extra == \"target-test\"",
+          "pytest_embedded_serial_esp; extra == \"target-test\"",
+          "idf_build_apps; extra == \"target-test\"",
+          "idf-component-manager; extra == \"target-test\"",
+          "pytest; extra == \"host-test\"",
+          "pytest-rerunfailures; extra == \"host-test\"",
+          "esptool; extra == \"host-test\""
+        ]
+      },
+      {
+        "name": "esp-idf-size",
+        "version": "1.7.1",
+        "metadata_sha256": "6094b3ca4ad2c6495b343c30abb81849e1afb2f2b5236feeb9c7aa9dcb21e2c1",
+        "requires": [
+          "pyyaml",
+          "rich",
+          "pre-commit; extra == \"dev\"",
+          "coverage; extra == \"dev\"",
+          "jsonschema; extra == \"dev\"",
+          "pytest; extra == \"dev\"",
+          "pytest-cov; extra == \"dev\"",
+          "commitizen; extra == \"dev\""
+        ]
+      },
+      {
+        "name": "esp-pylib",
+        "version": "1.2.0",
+        "metadata_sha256": "5ed01d78f58d892b9e5ff91d4870a3148a2485893471bf9a6ae81607ace415a1",
+        "requires": [
+          "rich",
+          "pre-commit; extra == \"dev\"",
+          "czespressif; extra == \"dev\"",
+          "websockets>=12.0; python_version >= \"3.8\" and extra == \"ide\"",
+          "pyserial>=3.3; extra == \"serial\"",
+          "rich-click<2,>=1.7; extra == \"cli\"",
+          "click<9,>=8.0; extra == \"cli\"",
+          "pytest; extra == \"test\""
+        ]
+      },
+      {
+        "name": "esp_idf_nvs_partition_gen",
+        "version": "0.1.9",
+        "metadata_sha256": "88bf2e23eeeb8d3eeb8ef5af3bfccb4f15f28f8eee52a77fc67164bf18f14dba",
+        "requires": [
+          "cryptography",
+          "pre-commit ; extra == 'dev'"
+        ]
+      },
+      {
+        "name": "esp_idf_panic_decoder",
+        "version": "1.5.0",
+        "metadata_sha256": "db419a717de3ce1d5093b574d7b091f857b72009c4f85a9b672cc1188ee1df17",
+        "requires": [
+          "pyelftools",
+          "pyparsing",
+          "pre-commit; extra == \"dev\"",
+          "czespressif; extra == \"dev\""
+        ]
+      },
+      {
+        "name": "esptool",
+        "version": "4.12.0",
+        "metadata_sha256": "e6bc6301fff8a9cc129411027fec1f3d105bf4f14caa92473d569dae6d10ca25",
+        "requires": [
+          "bitstring!=4.2.0,>=3.1.6",
+          "cryptography>=2.1.4",
+          "ecdsa>=0.16.0",
+          "cryptography<49.0.0; platform_system == \"Darwin\" and platform_machine == \"x86_64\"",
+          "pyserial>=3.3",
+          "reedsolo<1.8,>=1.5.3",
+          "PyYAML>=5.1",
+          "intelhex",
+          "argcomplete>=3; sys_platform != \"win32\"",
+          "pyelftools; extra == \"dev\"",
+          "coverage~=6.0; extra == \"dev\"",
+          "pre-commit; extra == \"dev\"",
+          "pytest; extra == \"dev\"",
+          "pytest-rerunfailures; extra == \"dev\"",
+          "requests; extra == \"dev\"",
+          "commitizen; extra == \"dev\"",
+          "python-pkcs11; extra == \"hsm\""
+        ]
+      },
+      {
+        "name": "freertos-gdb",
+        "version": "1.0.4",
+        "metadata_sha256": "492dc8a857bee170113be9609e77e6af514c36d430438c1d0ec843b9967dc450",
+        "requires": []
+      },
+      {
+        "name": "idf-component-manager",
+        "version": "2.5.2",
+        "metadata_sha256": "d3bdbe9e5947a4f752be5dffa9e4e79742c5a6272d777895181327c4c6905b6c",
+        "requires": [
+          "psutil",
+          "click",
+          "colorama",
+          "pyparsing",
+          "ruamel.yaml",
+          "requests",
+          "requests-file",
+          "requests-toolbelt",
+          "tqdm",
+          "jsonref",
+          "pydantic!=2.12.0",
+          "pydantic-core",
+          "pydantic-settings",
+          "pathvalidate",
+          "typing-extensions; python_version < \"3.12\"",
+          "truststore; python_version >= \"3.10\"",
+          "importlib-metadata; python_version < \"3.8\"",
+          "sphinx; extra == \"docs\"",
+          "sphinx-click; extra == \"docs\"",
+          "sphinx-copybutton; extra == \"docs\"",
+          "sphinx-rtd-theme; extra == \"docs\"",
+          "sphinx-tabs; extra == \"docs\"",
+          "sphinx_collapse; extra == \"docs\"",
+          "autodoc_pydantic; extra == \"docs\"",
+          "docutils<0.22; extra == \"docs\"",
+          "jinja2; extra == \"test\"",
+          "jsonschema; extra == \"test\"",
+          "pexpect; extra == \"test\"",
+          "pytest; extra == \"test\"",
+          "pytest-cov; extra == \"test\"",
+          "pytest-mock; extra == \"test\"",
+          "pytest-split; extra == \"test\"",
+          "requests-mock; extra == \"test\"",
+          "vcrpy; extra == \"test\"",
+          "urllib3<2.3; extra == \"test\"",
+          "commitizen; extra == \"dev\"",
+          "deptry; extra == \"dev\"",
+          "pre-commit; extra == \"dev\"",
+          "idf-component-manager[dev,docs,test]; extra == \"all\""
+        ]
+      },
+      {
+        "name": "idna",
+        "version": "3.20",
+        "metadata_sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85",
+        "requires": [
+          "ruff >= 0.16.0 ; extra == \"all\"",
+          "mypy >= 1.11.2 ; extra == \"all\"",
+          "ty >= 0.0.37 ; extra == \"all\"",
+          "pytest >= 8.3.2 ; extra == \"all\"",
+          "hypothesis >= 6.141.1 ; extra == \"all\"",
+          "coverage >= 7.10.0 ; extra == \"all\""
+        ]
+      },
+      {
+        "name": "intelhex",
+        "version": "2.3.0",
+        "metadata_sha256": "8447ddc7d988a46fd8febe24d4a8757753907c602a7d2d7ddc76c8b73df38596",
+        "requires": []
+      },
+      {
+        "name": "jsonref",
+        "version": "1.1.0",
+        "metadata_sha256": "f98db3890394fba23912faab86ad8f70ed564fc8c885298b636b270f28453e43",
+        "requires": []
+      },
+      {
+        "name": "markdown-it-py",
+        "version": "4.2.0",
+        "metadata_sha256": "72c36ff516755443b1ecb61e17b2567a990230b49a504b0eb0c42d5f82448a9c",
+        "requires": [
+          "mdurl~=0.1",
+          "psutil ; extra == \"benchmarking\"",
+          "pytest ; extra == \"benchmarking\"",
+          "pytest-benchmark ; extra == \"benchmarking\"",
+          "commonmark~=0.9 ; extra == \"compare\"",
+          "markdown~=3.4 ; extra == \"compare\"",
+          "mistletoe~=1.0 ; extra == \"compare\"",
+          "mistune~=3.0 ; extra == \"compare\"",
+          "panflute~=2.3 ; extra == \"compare\"",
+          "markdown-it-pyrs ; extra == \"compare\"",
+          "linkify-it-py>=1,<3 ; extra == \"linkify\"",
+          "mdit-py-plugins>=0.5.0 ; extra == \"plugins\"",
+          "gprof2dot ; extra == \"profiling\"",
+          "mdit-py-plugins>=0.5.0 ; extra == \"rtd\"",
+          "myst-parser ; extra == \"rtd\"",
+          "pyyaml ; extra == \"rtd\"",
+          "sphinx ; extra == \"rtd\"",
+          "sphinx-copybutton ; extra == \"rtd\"",
+          "sphinx-design ; extra == \"rtd\"",
+          "sphinx-book-theme~=1.0 ; extra == \"rtd\"",
+          "jupyter_sphinx ; extra == \"rtd\"",
+          "ipykernel ; extra == \"rtd\"",
+          "coverage ; extra == \"testing\"",
+          "pytest ; extra == \"testing\"",
+          "pytest-cov ; extra == \"testing\"",
+          "pytest-regressions ; extra == \"testing\"",
+          "pytest-timeout ; extra == \"testing\"",
+          "requests ; extra == \"testing\""
+        ]
+      },
+      {
+        "name": "mdurl",
+        "version": "0.1.2",
+        "metadata_sha256": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d",
+        "requires": []
+      },
+      {
+        "name": "packaging",
+        "version": "26.3",
+        "metadata_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+        "requires": []
+      },
+      {
+        "name": "pathvalidate",
+        "version": "3.3.1",
+        "metadata_sha256": "3eec1267d139476942b2c6bf904d2f57271bcd12e45fc42397d1f2620426ae11",
+        "requires": [
+          "sphinx_rtd_theme>=1.2.2; extra == \"docs\"",
+          "Sphinx>=2.4; extra == \"docs\"",
+          "urllib3<2; extra == \"docs\"",
+          "readmemaker>=1.2.0; extra == \"readme\"",
+          "path<18,>=13; extra == \"readme\"",
+          "allpairspy>=2; extra == \"test\"",
+          "click>=6.2; extra == \"test\"",
+          "Faker>=1.0.8; extra == \"test\"",
+          "pytest>=6.0.1; extra == \"test\"",
+          "pytest-md-report>=0.6.2; extra == \"test\""
+        ]
+      },
+      {
+        "name": "pip",
+        "version": "26.2.1",
+        "metadata_sha256": "3a561005822841f2c45f442f6c7a7505172c8c376c9fe274d876c8ac912968cb",
+        "requires": []
+      },
+      {
+        "name": "psutil",
+        "version": "7.2.2",
+        "metadata_sha256": "510303b5ee24fa738aea8e2be19727ed26a33a9cf2e1c45d116e62cb55064d19",
+        "requires": [
+          "psleak; extra == \"dev\"",
+          "pytest; extra == \"dev\"",
+          "pytest-instafail; extra == \"dev\"",
+          "pytest-xdist; extra == \"dev\"",
+          "setuptools; extra == \"dev\"",
+          "pywin32; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == \"dev\"",
+          "wheel; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == \"dev\"",
+          "wmi; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == \"dev\"",
+          "abi3audit; extra == \"dev\"",
+          "black; extra == \"dev\"",
+          "check-manifest; extra == \"dev\"",
+          "coverage; extra == \"dev\"",
+          "packaging; extra == \"dev\"",
+          "pylint; extra == \"dev\"",
+          "pyperf; extra == \"dev\"",
+          "pypinfo; extra == \"dev\"",
+          "pytest-cov; extra == \"dev\"",
+          "requests; extra == \"dev\"",
+          "rstcheck; extra == \"dev\"",
+          "ruff; extra == \"dev\"",
+          "sphinx; extra == \"dev\"",
+          "sphinx_rtd_theme; extra == \"dev\"",
+          "toml-sort; extra == \"dev\"",
+          "twine; extra == \"dev\"",
+          "validate-pyproject[all]; extra == \"dev\"",
+          "virtualenv; extra == \"dev\"",
+          "vulture; extra == \"dev\"",
+          "wheel; extra == \"dev\"",
+          "colorama; os_name == \"nt\" and extra == \"dev\"",
+          "pyreadline3; os_name == \"nt\" and extra == \"dev\"",
+          "psleak; extra == \"test\"",
+          "pytest; extra == \"test\"",
+          "pytest-instafail; extra == \"test\"",
+          "pytest-xdist; extra == \"test\"",
+          "setuptools; extra == \"test\"",
+          "pywin32; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == \"test\"",
+          "wheel; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == \"test\"",
+          "wmi; (os_name == \"nt\" and implementation_name != \"pypy\") and extra == \"test\""
+        ]
+      },
+      {
+        "name": "pyclang",
+        "version": "0.7.0",
+        "metadata_sha256": "c50bed3a40dbd1486f6d627bcc82ca229765e6d116bf4e23ec6a55b3629843ef",
+        "requires": [
+          "esp-pylib[cli]>=1.1.1",
+          "rich",
+          "codereport~=0.4; extra == \"html\"",
+          "setuptools<82; extra == \"html\""
+        ]
+      },
+      {
+        "name": "pycparser",
+        "version": "3.11",
+        "metadata_sha256": "e3a74c846648bb55f4f907284b745e2003b87b96d9c9d17a8a50cf37804541c9",
+        "requires": []
+      },
+      {
+        "name": "pydantic",
+        "version": "2.14.1",
+        "metadata_sha256": "4d4c8e8d5e6a27d5208f0d7949f25628e6747133034969d4d1399b1ad5394036",
+        "requires": [
+          "annotated-types>=0.6.0",
+          "pydantic-core==2.50.1",
+          "typing-extensions>=4.16.0",
+          "typing-inspection>=0.4.4",
+          "email-validator>=2.0.0; extra == 'email'",
+          "tzdata; (platform_system == 'Windows') and extra == 'timezone'"
+        ]
+      },
+      {
+        "name": "pydantic-settings",
+        "version": "2.16.0",
+        "metadata_sha256": "470656112388bca95fd7d27b8954fda1f11dd6579563cfb9c0ea0445d1746b77",
+        "requires": [
+          "pydantic>=2.7.0",
+          "python-dotenv>=1.2.2",
+          "typing-extensions>=4.0.0",
+          "typing-inspection>=0.4.0",
+          "boto3>=1.35.0; extra == 'aws-secrets-manager'",
+          "boto3>=1.35.0; extra == 'aws-systems-manager'",
+          "azure-identity>=1.16.0; extra == 'azure-key-vault'",
+          "azure-keyvault-secrets>=4.8.0; extra == 'azure-key-vault'",
+          "google-cloud-secret-manager>=2.23.1; extra == 'gcp-secret-manager'",
+          "pyyaml>=6.0.1; extra == 'yaml'"
+        ]
+      },
+      {
+        "name": "pydantic_core",
+        "version": "2.50.1",
+        "metadata_sha256": "ae6817764b603fa2300cd31b9566ecc33476df46163c4150fffc353121a166f2",
+        "requires": [
+          "typing-extensions>=4.16.0"
+        ]
+      },
+      {
+        "name": "pyelftools",
+        "version": "0.33",
+        "metadata_sha256": "dbbb739509c795b8b7e700057880a88365218bb1c7216b198a22c97c8aedce62",
+        "requires": []
+      },
+      {
+        "name": "pygdbmi",
+        "version": "0.11.0.0",
+        "metadata_sha256": "efb825d44e3cd515618508e1eed68bda4aaff98072fbda54d255c094ff22cd72",
+        "requires": []
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.0",
+        "metadata_sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43",
+        "requires": [
+          "colorama>=0.4.6; extra == 'windows-terminal'"
+        ]
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.2.5",
+        "metadata_sha256": "cd543f26f0f59ac7b446f57cc91e8def7a3eb735fdd5e91c4e402b8725696eba",
+        "requires": [
+          "railroad-diagrams ; extra == \"diagrams\"",
+          "jinja2 ; extra == \"diagrams\""
+        ]
+      },
+      {
+        "name": "pyserial",
+        "version": "3.5",
+        "metadata_sha256": "42a8ab7e94ef0b7baa7e94cdac65d6b9254c608476f630120c990007bf472943",
+        "requires": [
+          "hidapi; extra == 'cp2110'"
+        ]
+      },
+      {
+        "name": "python-dotenv",
+        "version": "1.2.4",
+        "metadata_sha256": "87cfee6042412d48df1100ea7822684988c3f2b79de7a250f4717f4df3026d6f",
+        "requires": [
+          "click>=5.0; extra == \"cli\""
+        ]
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.3",
+        "metadata_sha256": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34",
+        "requires": []
+      },
+      {
+        "name": "reedsolo",
+        "version": "1.7.0",
+        "metadata_sha256": "280d44942b09737aa52797afee4bb72b1687339078653af0b6bc58b8f7e57172",
+        "requires": []
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2",
+        "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27",
+        "requires": [
+          "charset_normalizer<4,>=2",
+          "idna<4,>=2.5",
+          "urllib3<3,>=1.26",
+          "certifi>=2023.5.7",
+          "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+          "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+        ]
+      },
+      {
+        "name": "requests-file",
+        "version": "3.0.1",
+        "metadata_sha256": "105ec607c4a90c119e788c0d143dd87d9f2cfd6fdbca8ea96da5e2aa56e4caae",
+        "requires": [
+          "requests>=1.0.0"
+        ]
+      },
+      {
+        "name": "requests-toolbelt",
+        "version": "1.0.0",
+        "metadata_sha256": "fa52f26237cc8d148d25c5746fdca499a56d0e765e69095cc3564a07cce23967",
+        "requires": [
+          "requests (<3.0.0,>=2.0.1)"
+        ]
+      },
+      {
+        "name": "rich",
+        "version": "15.0.0",
+        "metadata_sha256": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b",
+        "requires": [
+          "ipywidgets (>=7.5.1,<9) ; extra == \"jupyter\"",
+          "markdown-it-py (>=2.2.0)",
+          "pygments (>=2.13.0,<3.0.0)"
+        ]
+      },
+      {
+        "name": "rich-click",
+        "version": "1.9.9",
+        "metadata_sha256": "685d5a1b3365f5717c08b78c69c65b1fc07262bcd4f7f08e2d9a1d1f06d11dda",
+        "requires": [
+          "click>=8",
+          "colorama; platform_system == \"Windows\"",
+          "rich>=12",
+          "typing-extensions>=4; python_version < \"3.11\""
+        ]
+      },
+      {
+        "name": "ruamel.yaml",
+        "version": "0.19.1",
+        "metadata_sha256": "1ecd311518266882ede8804686f758255d6dff89a71a646bb6970a69615e39f6",
+        "requires": [
+          "ruamel.yaml.clib; platform_python_implementation == \"CPython\" and extra == \"oldlibyaml\"",
+          "ruamel.yaml.clibz>=0.3.7; platform_python_implementation == \"CPython\" and extra == \"libyaml\"",
+          "ruamel.yaml.jinja2>=0.2; extra == \"jinja2\"",
+          "ryd; extra == \"docs\"",
+          "mercurial>5.7; extra == \"docs\""
+        ]
+      },
+      {
+        "name": "setuptools",
+        "version": "84.0.0",
+        "metadata_sha256": "3ef2975718dd31cabdd5829455e9b868ca14dbf79ed8fed2de0af4e87347006e",
+        "requires": [
+          "pytest!=8.1.*,>=6; extra == \"test\"",
+          "virtualenv>=13.0.0; extra == \"test\"",
+          "wheel>=0.44.0; extra == \"test\"",
+          "pip>=19.1; extra == \"test\"",
+          "packaging>=24.2; extra == \"test\"",
+          "jaraco.envs>=2.2; extra == \"test\"",
+          "pytest-xdist>=3; extra == \"test\"",
+          "jaraco.path>=3.7.2; extra == \"test\"",
+          "build[virtualenv]>=1.0.3; extra == \"test\"",
+          "filelock>=3.4.0; extra == \"test\"",
+          "ini2toml[lite]>=0.14; extra == \"test\"",
+          "tomli-w>=1.0.0; extra == \"test\"",
+          "pytest-timeout; extra == \"test\"",
+          "pytest-perf; sys_platform != \"cygwin\" and extra == \"test\"",
+          "jaraco.develop>=7.21; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == \"test\"",
+          "pytest-home>=0.5; extra == \"test\"",
+          "pytest-subprocess; extra == \"test\"",
+          "pyproject-hooks!=1.1; extra == \"test\"",
+          "jaraco.test>=5.5; extra == \"test\"",
+          "sphinx>=3.5; extra == \"doc\"",
+          "jaraco.packaging>=9.3; extra == \"doc\"",
+          "rst.linker>=1.9; extra == \"doc\"",
+          "furo; extra == \"doc\"",
+          "sphinx-lint; extra == \"doc\"",
+          "jaraco.tidelift>=1.4; extra == \"doc\"",
+          "pygments-github-lexers==0.0.5; extra == \"doc\"",
+          "sphinx-favicon; extra == \"doc\"",
+          "sphinx-inline-tabs; extra == \"doc\"",
+          "sphinx-reredirects; extra == \"doc\"",
+          "sphinxcontrib-towncrier; extra == \"doc\"",
+          "sphinx-notfound-page<2,>=1; extra == \"doc\"",
+          "pyproject-hooks!=1.1; extra == \"doc\"",
+          "towncrier<24.7; extra == \"doc\"",
+          "packaging>=24.2; extra == \"core\"",
+          "more_itertools>=8.8; extra == \"core\"",
+          "jaraco.text>=3.7; extra == \"core\"",
+          "importlib_metadata>=6; python_version < \"3.10\" and extra == \"core\"",
+          "tomli>=2.0.1; python_version < \"3.11\" and extra == \"core\"",
+          "wheel>=0.43.0; extra == \"core\"",
+          "jaraco.functools>=4; extra == \"core\"",
+          "more_itertools; extra == \"core\"",
+          "pytest-checkdocs>=2.14; extra == \"check\"",
+          "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+          "ruff>=0.13.0; sys_platform != \"cygwin\" and extra == \"check\"",
+          "pytest-cov; extra == \"cover\"",
+          "pytest-enabler>=3.4; extra == \"enabler\"",
+          "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\"",
+          "mypy==1.18.*; extra == \"type\"",
+          "importlib_metadata>=7.0.2; python_version < \"3.10\" and extra == \"type\"",
+          "jaraco.develop>=7.21; sys_platform != \"cygwin\" and extra == \"type\""
+        ]
+      },
+      {
+        "name": "six",
+        "version": "1.17.0",
+        "metadata_sha256": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468",
+        "requires": []
+      },
+      {
+        "name": "tibs",
+        "version": "0.5.7",
+        "metadata_sha256": "fd17d7a634941ff64f330db0f46aa5f4cecbac8a264087db88f1ec4d8b7d83f1",
+        "requires": [
+          "pytest>=9.0.0 ; extra == 'dev'",
+          "hypothesis>=6.151.0 ; extra == 'dev'",
+          "pytest-benchmark>=5.2.0 ; extra == 'dev'",
+          "pyright>=1.1.389 ; extra == 'dev'",
+          "build ; extra == 'dev'"
+        ]
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.1",
+        "metadata_sha256": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57",
+        "requires": [
+          "colorama; platform_system == \"Windows\"",
+          "requests; extra == \"discord\"",
+          "envwrap; extra == \"discord\"",
+          "slack-sdk; extra == \"slack\"",
+          "envwrap; extra == \"slack\"",
+          "requests; extra == \"telegram\"",
+          "envwrap; extra == \"telegram\"",
+          "ipywidgets>=6; extra == \"notebook\""
+        ]
+      },
+      {
+        "name": "truststore",
+        "version": "0.10.5",
+        "metadata_sha256": "1fd496f290853214e630d96f7163d2dd916f84ebe634b58aa827d6853e8f8610",
+        "requires": []
+      },
+      {
+        "name": "typing-inspection",
+        "version": "0.4.4",
+        "metadata_sha256": "bad3d9e6342ef6750cf5128ec942327b8bebdce0b6e4d6f67cb15b27ae5118da",
+        "requires": [
+          "typing-extensions>=4.15.0"
+        ]
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "requires": []
+      },
+      {
+        "name": "urllib3",
+        "version": "1.26.20",
+        "metadata_sha256": "7c01339f31eda983b7292add19608afe2db7dcbebc7ed29152537b2a4689179f",
+        "requires": [
+          "brotlicffi>=0.8.0; ((os_name != \"nt\" or python_version >= \"3\") and platform_python_implementation != \"CPython\") and extra == \"brotli\"",
+          "brotli==1.0.9; (os_name != \"nt\" and python_version < \"3\" and platform_python_implementation == \"CPython\") and extra == \"brotli\"",
+          "brotlipy>=0.6.0; (os_name == \"nt\" and python_version < \"3\") and extra == \"brotli\"",
+          "brotli>=1.0.9; (python_version >= \"3\" and platform_python_implementation == \"CPython\") and extra == \"brotli\"",
+          "pyOpenSSL>=0.14; extra == \"secure\"",
+          "cryptography>=1.3.4; extra == \"secure\"",
+          "idna>=2.0.0; extra == \"secure\"",
+          "certifi; extra == \"secure\"",
+          "urllib3-secure-extra; extra == \"secure\"",
+          "ipaddress; python_version == \"2.7\" and extra == \"secure\"",
+          "PySocks!=1.5.7,<2.0,>=1.5.6; extra == \"socks\""
+        ]
+      }
+    ],
+    "qemu": [
+      {
+        "name": "attrs",
+        "version": "26.1.0",
+        "metadata_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc",
+        "requires": []
+      },
+      {
+        "name": "cmake",
+        "version": "3.30.9",
+        "metadata_sha256": "0a36862c9a66ca24e167b491f68600b0830bb235bc859b4df65e93e267d30517",
+        "requires": [
+          "importlib_metadata>=1.4; python_version < \"3.8\""
+        ]
+      },
+      {
+        "name": "distlib",
+        "version": "0.4.3",
+        "metadata_sha256": "6c988f8c23faa0ef8734f6863b32976d65f5851333161e8a8df3d80fc57e080d",
+        "requires": []
+      },
+      {
+        "name": "filelock",
+        "version": "3.32.7",
+        "metadata_sha256": "8ca3e60f5144b556a3e5ed85cdf45ad708f28f1358be397ce9b052d8b450a363",
+        "requires": []
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.25.1",
+        "metadata_sha256": "31f83c1579e46e1af62269cefa5d83534ef155f3ee21914f7881bbd544bc125c",
+        "requires": [
+          "attrs>=22.2.0",
+          "jsonschema-specifications>=2023.03.6",
+          "referencing>=0.28.4",
+          "rpds-py>=0.7.1",
+          "fqdn; extra == 'format'",
+          "idna; extra == 'format'",
+          "isoduration; extra == 'format'",
+          "jsonpointer>1.13; extra == 'format'",
+          "rfc3339-validator; extra == 'format'",
+          "rfc3987; extra == 'format'",
+          "uri-template; extra == 'format'",
+          "webcolors>=1.11; extra == 'format'",
+          "fqdn; extra == 'format-nongpl'",
+          "idna; extra == 'format-nongpl'",
+          "isoduration; extra == 'format-nongpl'",
+          "jsonpointer>1.13; extra == 'format-nongpl'",
+          "rfc3339-validator; extra == 'format-nongpl'",
+          "rfc3986-validator>0.1.0; extra == 'format-nongpl'",
+          "rfc3987-syntax>=1.1.0; extra == 'format-nongpl'",
+          "uri-template; extra == 'format-nongpl'",
+          "webcolors>=24.6.0; extra == 'format-nongpl'"
+        ]
+      },
+      {
+        "name": "jsonschema-specifications",
+        "version": "2025.9.1",
+        "metadata_sha256": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d",
+        "requires": [
+          "referencing>=0.31.0"
+        ]
+      },
+      {
+        "name": "meson",
+        "version": "1.5.0",
+        "metadata_sha256": "a5e5cf1febbafc1fe703295770536a1bd393c68b7174028686b17ce8ebc29932",
+        "requires": [
+          "ninja >=1.8.2 ; extra == 'ninja'",
+          "tqdm ; extra == 'progress'",
+          "mypy ; extra == 'typing'",
+          "typing-extensions ; (python_version < \"3.8\") and extra == 'typing'"
+        ]
+      },
+      {
+        "name": "ninja",
+        "version": "1.13.0",
+        "metadata_sha256": "8d76fc4e382cedcd22bcaeaa748af39b3fa7931b72442396d15cb181659d0a4e",
+        "requires": []
+      },
+      {
+        "name": "pip",
+        "version": "25.0.1",
+        "metadata_sha256": "4fa7318cf30f979db7cec45c12cbbc2b4f88a15f12eefbf59a6291d0a03af926",
+        "requires": []
+      },
+      {
+        "name": "platformdirs",
+        "version": "4.13.1",
+        "metadata_sha256": "da6bdcb4923830ef4d26a956f52dd313fcb5f23be5170b20622ae9440877c1e9",
+        "requires": []
+      },
+      {
+        "name": "pycotap",
+        "version": "1.3.1",
+        "metadata_sha256": "5e7bbd6152b9d56dd1322beb3892675b71d351717511168b0820ecbc00cebf4d",
+        "requires": []
+      },
+      {
+        "name": "referencing",
+        "version": "0.37.0",
+        "metadata_sha256": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a",
+        "requires": [
+          "attrs>=22.2.0",
+          "rpds-py>=0.7.0",
+          "typing-extensions>=4.4.0; python_version < '3.13'"
+        ]
+      },
+      {
+        "name": "rpds-py",
+        "version": "2026.9.1",
+        "metadata_sha256": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
+        "requires": []
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46",
+        "requires": []
+      },
+      {
+        "name": "virtualenv",
+        "version": "20.35.3",
+        "metadata_sha256": "3b2e44750cc1e4f08c92c422c40e6e881bed9679f05553db91e7e9da54f5528c",
+        "requires": [
+          "distlib<1,>=0.3.7",
+          "filelock<4,>=3.12.2",
+          "importlib-metadata>=6.6; python_version < '3.8'",
+          "platformdirs<5,>=3.9.1",
+          "typing-extensions>=4.13.2; python_version < '3.11'",
+          "furo>=2023.7.26; extra == 'docs'",
+          "proselint>=0.13; extra == 'docs'",
+          "sphinx!=7.3,>=7.1.2; extra == 'docs'",
+          "sphinx-argparse>=0.4; extra == 'docs'",
+          "sphinxcontrib-towncrier>=0.2.1a0; extra == 'docs'",
+          "towncrier>=23.6; extra == 'docs'",
+          "covdefaults>=2.3; extra == 'test'",
+          "coverage-enable-subprocess>=1; extra == 'test'",
+          "coverage>=7.2.7; extra == 'test'",
+          "flaky>=3.7; extra == 'test'",
+          "packaging>=23.1; extra == 'test'",
+          "pytest-env>=0.8.2; extra == 'test'",
+          "pytest-freezer>=0.4.8; (platform_python_implementation == 'PyPy' or platform_python_implementation == 'GraalVM' or (platform_python_implementation == 'CPython' and sys_platform == 'win32' and python_version >= '3.13')) and extra == 'test'",
+          "pytest-mock>=3.11.1; extra == 'test'",
+          "pytest-randomly>=3.12; extra == 'test'",
+          "pytest-timeout>=2.1; extra == 'test'",
+          "pytest>=7.4; extra == 'test'",
+          "setuptools>=68; extra == 'test'",
+          "time-machine>=2.10; (platform_python_implementation == 'CPython') and extra == 'test'"
+        ]
+      }
+    ]
+  }
+}

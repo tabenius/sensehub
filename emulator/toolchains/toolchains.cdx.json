@@ -1,0 +1,3777 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "SenseHub emulator build environment",
+      "version": "1",
+      "bom-ref": "sensehub:emulator-build-environment"
+    },
+    "properties": [
+      {
+        "name": "sensehub:scope",
+        "value": "emulator build environment, not shipped firmware"
+      },
+      {
+        "name": "sensehub:coverage",
+        "value": "Installed toolchain inventory with source revisions and archive hashes. Incomplete transitive host OS closure; not a vulnerability scan, full product SBOM, or firmware link-map SBOM."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "file",
+      "name": "ESP32 ROM",
+      "version": "observed-build",
+      "bom-ref": "artifact:ESP32 ROM",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9115bbcd03da9f54d3baca5ad94d588a43da54ed332347137ba3dc9010df258b"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "gpio-loopback ELF",
+      "version": "observed-build",
+      "bom-ref": "artifact:gpio-loopback ELF",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fda59ab95dc6f4c7dc137e7b74044917f7047913ef1ffd0761be92976733e05c"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "gpio-loopback flash image",
+      "version": "observed-build",
+      "bom-ref": "artifact:gpio-loopback flash image",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "defa39927028550b4e78dcec651cd1e77d23371bcbf2e40444b2ff701571a40e"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "qemu-system-xtensa",
+      "version": "observed-build",
+      "bom-ref": "artifact:qemu-system-xtensa",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3379075be546e7d44f3002cb3b0d68ff0a937ded2c460f0e5d90ca7a6902c5d6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgcrypt20",
+      "version": "1.12.4-2",
+      "bom-ref": "deb:libgcrypt20",
+      "purl": "pkg:deb/kali/libgcrypt20@1.12.4-2?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e2736abceb853d036da0eb0e9f93992dcd31636fe667ef3372d203f53fe30d9c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/libg/libgcrypt20/libgcrypt20_1.12.4-2_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgcrypt20-dev",
+      "version": "1.12.4-2",
+      "bom-ref": "deb:libgcrypt20-dev",
+      "purl": "pkg:deb/kali/libgcrypt20-dev@1.12.4-2?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "17b631c431581518c051a8e20c418d5eccd06eed0ab888e1ab78f2a1cc2b6538"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/libg/libgcrypt20/libgcrypt20-dev_1.12.4-2_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgio-2.0-dev",
+      "version": "2.90.0-1",
+      "bom-ref": "deb:libgio-2.0-dev",
+      "purl": "pkg:deb/kali/libgio-2.0-dev@2.90.0-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8dcd85fafe5e0a925a5b885dea9a574e5999efe18ddcf933dff10186cac70b44"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libgio-2.0-dev_2.90.0-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libglib2.0-0t64",
+      "version": "2.90.0-1",
+      "bom-ref": "deb:libglib2.0-0t64",
+      "purl": "pkg:deb/kali/libglib2.0-0t64@2.90.0-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9757d41c83fea6c45aec01a63fb94d962d8311db87fde6efba9cd83e0c2422f5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libglib2.0-0t64_2.90.0-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libglib2.0-dev",
+      "version": "2.90.0-1",
+      "bom-ref": "deb:libglib2.0-dev",
+      "purl": "pkg:deb/kali/libglib2.0-dev@2.90.0-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4af5d25b92badd8355df6974596338a4d06119e1623f937b305001538fc39528"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libglib2.0-dev_2.90.0-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libglib2.0-dev-bin",
+      "version": "2.90.0-1",
+      "bom-ref": "deb:libglib2.0-dev-bin",
+      "purl": "pkg:deb/kali/libglib2.0-dev-bin@2.90.0-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dad0403d4dc142a17f22e3b04a8c95f9dd4f03b723b808b4537cbb4d6d29c28e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/g/glib2.0/libglib2.0-dev-bin_2.90.0-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgpg-error-dev",
+      "version": "1.61-5",
+      "bom-ref": "deb:libgpg-error-dev",
+      "purl": "pkg:deb/kali/libgpg-error-dev@1.61-5?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9c6550fb6eb4bd1381c24ee372defb33b6515d50663c5368390d3fc1fa29a84b"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/libg/libgpg-error/libgpg-error-dev_1.61-5_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgpg-error0",
+      "version": "1.61-5",
+      "bom-ref": "deb:libgpg-error0",
+      "purl": "pkg:deb/kali/libgpg-error0@1.61-5?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ef307016953fca2d257786cb323ad7c3b8b84fe9e17a64c9adeaae5d5a434d30"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/libg/libgpg-error/libgpg-error0_1.61-5_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libpcre2-8-0",
+      "version": "10.48-3",
+      "bom-ref": "deb:libpcre2-8-0",
+      "purl": "pkg:deb/kali/libpcre2-8-0@10.48-3?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b146e5b3ee63262f2d50cf431878f2304a4262edd287f3257fdfaa4b734a36be"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/p/pcre2/libpcre2-8-0_10.48-3_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libpcre2-dev",
+      "version": "10.48-3",
+      "bom-ref": "deb:libpcre2-dev",
+      "purl": "pkg:deb/kali/libpcre2-dev@10.48-3?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9e7067b3cb1dd652610e2c0566454dbeed96369460393668569c2c0e94108110"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/p/pcre2/libpcre2-dev_10.48-3_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libpixman-1-0",
+      "version": "0.46.4-1+b2",
+      "bom-ref": "deb:libpixman-1-0",
+      "purl": "pkg:deb/kali/libpixman-1-0@0.46.4-1%2Bb2?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8e47613699da340db9f3ac5ff1d4554994506626e83f7cc87d9445d7d7a5f7d9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/p/pixman/libpixman-1-0_0.46.4-1+b2_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libpixman-1-dev",
+      "version": "0.46.4-1+b2",
+      "bom-ref": "deb:libpixman-1-dev",
+      "purl": "pkg:deb/kali/libpixman-1-dev@0.46.4-1%2Bb2?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "19376c2ebf15bad2b5ed9faadbb40e338750d6d47e1205aa5fb74cec406626cd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/p/pixman/libpixman-1-dev_0.46.4-1+b2_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libslirp-dev",
+      "version": "4.9.5-1",
+      "bom-ref": "deb:libslirp-dev",
+      "purl": "pkg:deb/kali/libslirp-dev@4.9.5-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a13cd242799f4d3d39df946be5c5f224bb69cc80723fb576fdf82a254bba1494"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/libs/libslirp/libslirp-dev_4.9.5-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libslirp0",
+      "version": "4.9.5-1",
+      "bom-ref": "deb:libslirp0",
+      "purl": "pkg:deb/kali/libslirp0@4.9.5-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3fad48bcc3830a8d236678042e246121cfac26931311874d0a69f862dd82e5d3"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/libs/libslirp/libslirp0_4.9.5-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libsysprof-capture-4-dev",
+      "version": "51.0-1",
+      "bom-ref": "deb:libsysprof-capture-4-dev",
+      "purl": "pkg:deb/kali/libsysprof-capture-4-dev@51.0-1?arch=amd64",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a29ec8eda241b17210c98dd37c63a793d58d195be1719731ee6b03b254774073"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http.kali.org/kali/pool/main/s/sysprof/libsysprof-capture-4-dev_51.0-1_amd64.deb"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:installation",
+          "value": "private extracted prefix, not system-installed"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "esp-rom-elfs",
+      "version": "20241011",
+      "bom-ref": "esp-tool:esp-rom-elfs",
+      "purl": "pkg:generic/espressif/esp-rom-elfs@20241011",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "921f000164a421c7628fbfee55b173384aafaa51883adc65cd27bf9b0af9e9a9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-rom-elfs/releases/download/20241011/esp-rom-elfs-20241011.tar.gz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:hash-target",
+          "value": "vendor distribution archive"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "esp32ulp-elf",
+      "version": "2.38_20240113",
+      "bom-ref": "esp-tool:esp32ulp-elf",
+      "purl": "pkg:generic/espressif/esp32ulp-elf@2.38_20240113",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d13a808365b78465fa6591636dfbbb9604d9d15a397c3d9cd22626d54828ac2c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/binutils-gdb/releases/download/esp32ulp-elf-2.38_20240113/esp32ulp-elf-2.38_20240113-linux-amd64.tar.gz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:hash-target",
+          "value": "vendor distribution archive"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-or-later"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "openocd-esp32",
+      "version": "v0.12.0-esp32-20250707",
+      "bom-ref": "esp-tool:openocd-esp32",
+      "purl": "pkg:generic/espressif/openocd-esp32@v0.12.0-esp32-20250707",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "766293bd7a08900d3536f87a0a7ade960f07266f16e4147f95ca5ce4e15d4c5d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/openocd-esp32/releases/download/v0.12.0-esp32-20250707/openocd-esp32-linux-amd64-0.12.0-esp32-20250707.tar.gz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:hash-target",
+          "value": "vendor distribution archive"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-2.0-only"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "xtensa-esp-elf",
+      "version": "esp-14.2.0_20241119",
+      "bom-ref": "esp-tool:xtensa-esp-elf",
+      "purl": "pkg:generic/espressif/xtensa-esp-elf@esp-14.2.0_20241119",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e3e6dcf3d275c3c9ab0e4c8a9d93fd10e7efc035d435460576c9d95b4140c676"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/crosstool-NG/releases/download/esp-14.2.0_20241119/xtensa-esp-elf-14.2.0_20241119-x86_64-linux-gnu.tar.xz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:hash-target",
+          "value": "vendor distribution archive"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-with-GCC-exception"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "xtensa-esp-elf-gdb",
+      "version": "16.2_20250324",
+      "bom-ref": "esp-tool:xtensa-esp-elf-gdb",
+      "purl": "pkg:generic/espressif/xtensa-esp-elf-gdb@16.2_20250324",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "27b58ab12248e04277c4fdc74038cf0a001d5142df091ab94939ad35053738fd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/binutils-gdb/releases/download/esp-gdb-v16.2_20250324/xtensa-esp-elf-gdb-16.2_20250324-x86_64-linux-gnu.tar.gz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:hash-target",
+          "value": "vendor distribution archive"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-or-later"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bootloader/subproject/components/micro-ecc/micro-ecc",
+      "version": "24c60e243580c7868f4334a1ba3123481fe1aa48",
+      "bom-ref": "git:esp-idf/components/bootloader/subproject/components/micro-ecc/micro-ecc",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/kmackay/micro-ecc.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "24c60e243580c7868f4334a1ba3123481fe1aa48"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/controller/lib_esp32",
+      "version": "185c7205db1f5082d070d00ea5dfdbb24c291d05",
+      "bom-ref": "git:esp-idf/components/bt/controller/lib_esp32",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32-bt-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "185c7205db1f5082d070d00ea5dfdbb24c291d05"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/controller/lib_esp32c2/esp32c2-bt-lib",
+      "version": "ff958fab2f693e4b5974375cce525945fd238c4f",
+      "bom-ref": "git:esp-idf/components/bt/controller/lib_esp32c2/esp32c2-bt-lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32c2-bt-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "ff958fab2f693e4b5974375cce525945fd238c4f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/controller/lib_esp32c3_family",
+      "version": "0c68809d62e432427de97b5294f6619307f62f40",
+      "bom-ref": "git:esp-idf/components/bt/controller/lib_esp32c3_family",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32c3-bt-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "0c68809d62e432427de97b5294f6619307f62f40"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/controller/lib_esp32c5/esp32c5-bt-lib",
+      "version": "74cfecd57f600e5e00d175311893d241a6163cdd",
+      "bom-ref": "git:esp-idf/components/bt/controller/lib_esp32c5/esp32c5-bt-lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32c5-bt-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "74cfecd57f600e5e00d175311893d241a6163cdd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/controller/lib_esp32c6/esp32c6-bt-lib",
+      "version": "3655fcdaadb66bb4cd4d497c2dbd4e6e2a4cc696",
+      "bom-ref": "git:esp-idf/components/bt/controller/lib_esp32c6/esp32c6-bt-lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32c6-bt-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "3655fcdaadb66bb4cd4d497c2dbd4e6e2a4cc696"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/controller/lib_esp32h2/esp32h2-bt-lib",
+      "version": "a2ba40fae2462488f65efca042e5cecd9e018c7e",
+      "bom-ref": "git:esp-idf/components/bt/controller/lib_esp32h2/esp32h2-bt-lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32h2-bt-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "a2ba40fae2462488f65efca042e5cecd9e018c7e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/esp_ble_mesh/lib/lib",
+      "version": "d9fe7de9a9eb2a4e4c51172b9c303f9d800706fa",
+      "bom-ref": "git:esp-idf/components/bt/esp_ble_mesh/lib/lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-ble-mesh-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "d9fe7de9a9eb2a4e4c51172b9c303f9d800706fa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/bt/host/nimble/nimble",
+      "version": "b45dcedcafb7888174c3567002c36b342ec0b723",
+      "bom-ref": "git:esp-idf/components/bt/host/nimble/nimble",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-nimble.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "b45dcedcafb7888174c3567002c36b342ec0b723"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/cmock/CMock",
+      "version": "eeecc49ce8af123cf8ad40efdb9673e37b56230f",
+      "bom-ref": "git:esp-idf/components/cmock/CMock",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/ThrowTheSwitch/CMock.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "eeecc49ce8af123cf8ad40efdb9673e37b56230f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/cmock/CMock/vendor/c_exception",
+      "version": "71b47be7c950f1bf5f7e5303779fa99a16224bb6",
+      "bom-ref": "git:esp-idf/components/cmock/CMock/vendor/c_exception",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/throwtheswitch/cexception.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "71b47be7c950f1bf5f7e5303779fa99a16224bb6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/cmock/CMock/vendor/unity",
+      "version": "cf949f45ca6d172a177b00da21310607b97bc7a7",
+      "bom-ref": "git:esp-idf/components/cmock/CMock/vendor/unity",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/throwtheswitch/unity.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "cf949f45ca6d172a177b00da21310607b97bc7a7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/esp_coex/lib",
+      "version": "2d68674e3d522fb025e4666217f9cc1ca2af9399",
+      "bom-ref": "git:esp-idf/components/esp_coex/lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-coex-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "2d68674e3d522fb025e4666217f9cc1ca2af9399"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/esp_phy/lib",
+      "version": "45ce2703403784b4c3983a52e453988d61eb0e9d",
+      "bom-ref": "git:esp-idf/components/esp_phy/lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-phy-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "45ce2703403784b4c3983a52e453988d61eb0e9d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/esp_wifi/lib",
+      "version": "c1f74dcf9151ae21b7a3850b90952796a2806358",
+      "bom-ref": "git:esp-idf/components/esp_wifi/lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp32-wifi-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "c1f74dcf9151ae21b7a3850b90952796a2806358"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/heap/tlsf",
+      "version": "2867f6883a12920b1969ff9624c0ab0e4185c2ce",
+      "bom-ref": "git:esp-idf/components/heap/tlsf",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/tlsf.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "2867f6883a12920b1969ff9624c0ab0e4185c2ce"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/json/cJSON",
+      "version": "8f2beb57ddad1f94bed899790b00f46df893ccac",
+      "bom-ref": "git:esp-idf/components/json/cJSON",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/DaveGamble/cJSON.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "8f2beb57ddad1f94bed899790b00f46df893ccac"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/lwip/lwip",
+      "version": "ebabd6d79c120c5d4415755aab1d908d8b5fa372",
+      "bom-ref": "git:esp-idf/components/lwip/lwip",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-lwip.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "ebabd6d79c120c5d4415755aab1d908d8b5fa372"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/mbedtls/mbedtls",
+      "version": "b5d87eaa6748b7a6fa70593178c08b4480e9b71e",
+      "bom-ref": "git:esp-idf/components/mbedtls/mbedtls",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/mbedtls.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "b5d87eaa6748b7a6fa70593178c08b4480e9b71e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/mqtt/esp-mqtt",
+      "version": "6af4446a48ea7fa54948edc4e62277ed70abb6e1",
+      "bom-ref": "git:esp-idf/components/mqtt/esp-mqtt",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-mqtt.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "6af4446a48ea7fa54948edc4e62277ed70abb6e1"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/openthread/lib",
+      "version": "ec0296c44f628b8e1d1cb78898fe62baa2f90d13",
+      "bom-ref": "git:esp-idf/components/openthread/lib",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-thread-lib.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "ec0296c44f628b8e1d1cb78898fe62baa2f90d13"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/openthread/openthread",
+      "version": "b945928d722177cd9caeab2e1025499628c101ef",
+      "bom-ref": "git:esp-idf/components/openthread/openthread",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/openthread.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "b945928d722177cd9caeab2e1025499628c101ef"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/protobuf-c/protobuf-c",
+      "version": "abc67a11c6db271bedbb9f58be85d6f4e2ea8389",
+      "bom-ref": "git:esp-idf/components/protobuf-c/protobuf-c",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/protobuf-c/protobuf-c.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "abc67a11c6db271bedbb9f58be85d6f4e2ea8389"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/spiffs/spiffs",
+      "version": "0dbb3f71c5f6fae3747a9d935372773762baf852",
+      "bom-ref": "git:esp-idf/components/spiffs/spiffs",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/pellepl/spiffs.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "0dbb3f71c5f6fae3747a9d935372773762baf852"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf/components/unity/unity",
+      "version": "bf560290f6020737eafaa8b5cbd2177c3956c03f",
+      "bom-ref": "git:esp-idf/components/unity/unity",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/ThrowTheSwitch/Unity.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "bf560290f6020737eafaa8b5cbd2177c3956c03f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "binutils",
+      "version": "2.47-2",
+      "bom-ref": "host:binutils",
+      "purl": "pkg:deb/debian/binutils@2.47-2?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "gcc-16",
+      "version": "16.2.0-1",
+      "bom-ref": "host:gcc-16",
+      "purl": "pkg:deb/debian/gcc-16@16.2.0-1?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "git",
+      "version": "1:2.53.0-1",
+      "bom-ref": "host:git",
+      "purl": "pkg:deb/debian/git@1%3A2.53.0-1?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libatomic1",
+      "version": "16.2.0-1",
+      "bom-ref": "host:libatomic1",
+      "purl": "pkg:deb/debian/libatomic1@16.2.0-1?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libc6",
+      "version": "2.43-4",
+      "bom-ref": "host:libc6",
+      "purl": "pkg:deb/debian/libc6@2.43-4?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libc6-dev",
+      "version": "2.43-4",
+      "bom-ref": "host:libc6-dev",
+      "purl": "pkg:deb/debian/libc6-dev@2.43-4?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libcapstone-dev",
+      "version": "5.0.9-1",
+      "bom-ref": "host:libcapstone-dev",
+      "purl": "pkg:deb/debian/libcapstone-dev@5.0.9-1?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libcapstone5",
+      "version": "5.0.9-1",
+      "bom-ref": "host:libcapstone5",
+      "purl": "pkg:deb/debian/libcapstone5@5.0.9-1?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgmp-dev",
+      "version": "2:6.3.0+dfsg-5+b2",
+      "bom-ref": "host:libgmp-dev",
+      "purl": "pkg:deb/debian/libgmp-dev@2%3A6.3.0%2Bdfsg-5%2Bb2?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libgmp10",
+      "version": "2:6.3.0+dfsg-5+b2",
+      "bom-ref": "host:libgmp10",
+      "purl": "pkg:deb/debian/libgmp10@2%3A6.3.0%2Bdfsg-5%2Bb2?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libncurses-dev",
+      "version": "6.6+20260608-2",
+      "bom-ref": "host:libncurses-dev",
+      "purl": "pkg:deb/debian/libncurses-dev@6.6%2B20260608-2?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libncursesw6",
+      "version": "6.6+20260608-2",
+      "bom-ref": "host:libncursesw6",
+      "purl": "pkg:deb/debian/libncursesw6@6.6%2B20260608-2?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "libtinfo6",
+      "version": "6.6+20260608-2",
+      "bom-ref": "host:libtinfo6",
+      "purl": "pkg:deb/debian/libtinfo6@6.6%2B20260608-2?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pkgconf",
+      "version": "2.5.1-4",
+      "bom-ref": "host:pkgconf",
+      "purl": "pkg:deb/debian/pkgconf@2.5.1-4?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zlib1g",
+      "version": "1:1.3.dfsg+really1.3.2-3",
+      "bom-ref": "host:zlib1g",
+      "purl": "pkg:deb/debian/zlib1g@1%3A1.3.dfsg%2Breally1.3.2-3?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zlib1g-dev",
+      "version": "1:1.3.dfsg+really1.3.2-3",
+      "bom-ref": "host:zlib1g-dev",
+      "purl": "pkg:deb/debian/zlib1g-dev@1%3A1.3.dfsg%2Breally1.3.2-3?arch=amd64",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "observed host build prerequisite; not a portable install pin"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "SenseHub GPIO overlay/esp32_gpio.c",
+      "version": "local",
+      "bom-ref": "overlay:esp32_gpio.c",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4330d5a6d7f2b26166be1e0dc625f75b356c821561cc8dfacc89275ecb811e93"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "Patched QEMU GPIO state header",
+      "version": "local",
+      "bom-ref": "overlay:esp32_gpio.h",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "96b40077ef80eff744f08082fc44562d219d117a0290a67d7457ece2ebd4a2ff"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "SenseHub GPIO overlay/sensehub_gpio_core.h",
+      "version": "local",
+      "bom-ref": "overlay:sensehub_gpio_core.h",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "796c8b13d9858d8c27b6313872e6ac62205f120e3f1d81395b5134fdf67385b3"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "Python environment/bootstrap",
+      "version": "3.12.12",
+      "bom-ref": "python-env:bootstrap",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "build-tool-environment"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "Python environment/esp-idf",
+      "version": "3.12.12",
+      "bom-ref": "python-env:esp-idf",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "build-tool-environment"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "Python environment/qemu",
+      "version": "3.12.12",
+      "bom-ref": "python-env:qemu",
+      "properties": [
+        {
+          "name": "sensehub:role",
+          "value": "build-tool-environment"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "attrs",
+      "version": "26.1.0",
+      "bom-ref": "python:bootstrap:attrs",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cmake",
+      "version": "3.30.9",
+      "bom-ref": "python:bootstrap:cmake",
+      "purl": "pkg:pypi/cmake@3.30.9",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "0a36862c9a66ca24e167b491f68600b0830bb235bc859b4df65e93e267d30517"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"importlib_metadata>=1.4; python_version < \\\"3.8\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "distlib",
+      "version": "0.4.3",
+      "bom-ref": "python:bootstrap:distlib",
+      "purl": "pkg:pypi/distlib@0.4.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "6c988f8c23faa0ef8734f6863b32976d65f5851333161e8a8df3d80fc57e080d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "3.32.7",
+      "bom-ref": "python:bootstrap:filelock",
+      "purl": "pkg:pypi/filelock@3.32.7",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "8ca3e60f5144b556a3e5ed85cdf45ad708f28f1358be397ce9b052d8b450a363"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema",
+      "version": "4.25.1",
+      "bom-ref": "python:bootstrap:jsonschema",
+      "purl": "pkg:pypi/jsonschema@4.25.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "31f83c1579e46e1af62269cefa5d83534ef155f3ee21914f7881bbd544bc125c"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"attrs>=22.2.0\", \"jsonschema-specifications>=2023.03.6\", \"referencing>=0.28.4\", \"rpds-py>=0.7.1\", \"fqdn; extra == 'format'\", \"idna; extra == 'format'\", \"isoduration; extra == 'format'\", \"jsonpointer>1.13; extra == 'format'\", \"rfc3339-validator; extra == 'format'\", \"rfc3987; extra == 'format'\", \"uri-template; extra == 'format'\", \"webcolors>=1.11; extra == 'format'\", \"fqdn; extra == 'format-nongpl'\", \"idna; extra == 'format-nongpl'\", \"isoduration; extra == 'format-nongpl'\", \"jsonpointer>1.13; extra == 'format-nongpl'\", \"rfc3339-validator; extra == 'format-nongpl'\", \"rfc3986-validator>0.1.0; extra == 'format-nongpl'\", \"rfc3987-syntax>=1.1.0; extra == 'format-nongpl'\", \"uri-template; extra == 'format-nongpl'\", \"webcolors>=24.6.0; extra == 'format-nongpl'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "bom-ref": "python:bootstrap:jsonschema-specifications",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"referencing>=0.31.0\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ninja",
+      "version": "1.13.0",
+      "bom-ref": "python:bootstrap:ninja",
+      "purl": "pkg:pypi/ninja@1.13.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "8d76fc4e382cedcd22bcaeaa748af39b3fa7931b72442396d15cb181659d0a4e"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "25.3",
+      "bom-ref": "python:bootstrap:pip",
+      "purl": "pkg:pypi/pip@25.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "2a1ba0725e7d236fbe2d5c50a4fff9c9e3fe34ca494f2cebde5c45c3791379d3"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "platformdirs",
+      "version": "4.13.1",
+      "bom-ref": "python:bootstrap:platformdirs",
+      "purl": "pkg:pypi/platformdirs@4.13.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "da6bdcb4923830ef4d26a956f52dd313fcb5f23be5170b20622ae9440877c1e9"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "referencing",
+      "version": "0.37.0",
+      "bom-ref": "python:bootstrap:referencing",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"attrs>=22.2.0\", \"rpds-py>=0.7.0\", \"typing-extensions>=4.4.0; python_version < '3.13'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "bom-ref": "python:bootstrap:rpds-py",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "bom-ref": "python:bootstrap:typing-extensions",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "virtualenv",
+      "version": "20.35.3",
+      "bom-ref": "python:bootstrap:virtualenv",
+      "purl": "pkg:pypi/virtualenv@20.35.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "3b2e44750cc1e4f08c92c422c40e6e881bed9679f05553db91e7e9da54f5528c"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"distlib<1,>=0.3.7\", \"filelock<4,>=3.12.2\", \"importlib-metadata>=6.6; python_version < '3.8'\", \"platformdirs<5,>=3.9.1\", \"typing-extensions>=4.13.2; python_version < '3.11'\", \"furo>=2023.7.26; extra == 'docs'\", \"proselint>=0.13; extra == 'docs'\", \"sphinx!=7.3,>=7.1.2; extra == 'docs'\", \"sphinx-argparse>=0.4; extra == 'docs'\", \"sphinxcontrib-towncrier>=0.2.1a0; extra == 'docs'\", \"towncrier>=23.6; extra == 'docs'\", \"covdefaults>=2.3; extra == 'test'\", \"coverage-enable-subprocess>=1; extra == 'test'\", \"coverage>=7.2.7; extra == 'test'\", \"flaky>=3.7; extra == 'test'\", \"packaging>=23.1; extra == 'test'\", \"pytest-env>=0.8.2; extra == 'test'\", \"pytest-freezer>=0.4.8; (platform_python_implementation == 'PyPy' or platform_python_implementation == 'GraalVM' or (platform_python_implementation == 'CPython' and sys_platform == 'win32' and python_version >= '3.13')) and extra == 'test'\", \"pytest-mock>=3.11.1; extra == 'test'\", \"pytest-randomly>=3.12; extra == 'test'\", \"pytest-timeout>=2.1; extra == 'test'\", \"pytest>=7.4; extra == 'test'\", \"setuptools>=68; extra == 'test'\", \"time-machine>=2.10; (platform_python_implementation == 'CPython') and extra == 'test'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "bom-ref": "python:esp-idf:annotated-types",
+      "purl": "pkg:pypi/annotated-types@0.8.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "argcomplete",
+      "version": "3.7.2",
+      "bom-ref": "python:esp-idf:argcomplete",
+      "purl": "pkg:pypi/argcomplete@3.7.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "4026c68df050b923c0ac92bbbbd34248b341daeeedfc3d3f234979667f4e958a"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"coverage; extra == 'test'\", \"mypy; extra == 'test'\", \"pexpect; extra == 'test'\", \"ruff; extra == 'test'\", \"wheel; extra == 'test'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bitarray",
+      "version": "3.12.2",
+      "bom-ref": "python:esp-idf:bitarray",
+      "purl": "pkg:pypi/bitarray@3.12.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "2bba68e631816c4ba099147c84e31f84bc4008a1d7834fbe057d7f0c95bfc4c4"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bitstring",
+      "version": "4.4.0",
+      "bom-ref": "python:esp-idf:bitstring",
+      "purl": "pkg:pypi/bitstring@4.4.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "4b0a399c2d177faa62a8acab8a82de1219c15d49a60d5ec8558564ed61c13721"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"bitarray<4.0,>=3.0.0\", \"tibs<0.6,>=0.5.6\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "certifi",
+      "version": "2026.7.22",
+      "bom-ref": "python:esp-idf:certifi",
+      "purl": "pkg:pypi/certifi@2026.7.22",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "ef5af1638fbb23676ac3c5777dfcfc2cd9c348fe4172ed5ba3d277655b248090"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cffi",
+      "version": "2.1.1",
+      "bom-ref": "python:esp-idf:cffi",
+      "purl": "pkg:pypi/cffi@2.1.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "558bafb9093a8e790175d9ecff9688382981d744877dad86fd6770db0f4dc918"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pycparser; implementation_name != \\\"PyPy\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "charset-normalizer",
+      "version": "3.5.2",
+      "bom-ref": "python:esp-idf:charset-normalizer",
+      "purl": "pkg:pypi/charset-normalizer@3.5.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "89ce6362bb7be88558f4be99a98f5d1b4da93d19cd0323e5ee0bac05cf883dfb"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "click",
+      "version": "8.1.8",
+      "bom-ref": "python:esp-idf:click",
+      "purl": "pkg:pypi/click@8.1.8",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "589b50eae192db26cb7ef504e2f0b45c884806be32146c23acc051d9f88243e4"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"colorama; platform_system == 'Windows'\", \"importlib-metadata; python_version < '3.8'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "colorama",
+      "version": "0.4.6",
+      "bom-ref": "python:esp-idf:colorama",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "construct",
+      "version": "2.10.70",
+      "bom-ref": "python:esp-idf:construct",
+      "purl": "pkg:pypi/construct@2.10.70",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "e632d261149e2e6a54fccaade80b99fc43e9fa8f0c9f637f7bd24394fe6c8872"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"arrow ; extra == 'extras'\", \"cloudpickle ; extra == 'extras'\", \"cryptography ; extra == 'extras'\", \"lz4 ; extra == 'extras'\", \"numpy ; extra == 'extras'\", \"ruamel.yaml ; extra == 'extras'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cryptography",
+      "version": "44.0.3",
+      "bom-ref": "python:esp-idf:cryptography",
+      "purl": "pkg:pypi/cryptography@44.0.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "3761c2c9b00b0b2fb96a40a757d7302d5cf2ecc58ec4aed44bbdf64598529cec"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"cffi >=1.12 ; platform_python_implementation != 'PyPy'\", \"bcrypt >=3.1.5 ; extra == 'ssh'\", \"nox >=2024.4.15 ; extra == 'nox'\", \"nox[uv] >=2024.3.2 ; python_version >= '3.8' and extra == 'nox'\", \"cryptography-vectors ==44.0.3 ; extra == 'test'\", \"pytest >=7.4.0 ; extra == 'test'\", \"pytest-benchmark >=4.0 ; extra == 'test'\", \"pytest-cov >=2.10.1 ; extra == 'test'\", \"pytest-xdist >=3.5.0 ; extra == 'test'\", \"pretend >=0.7 ; extra == 'test'\", \"certifi >=2024 ; extra == 'test'\", \"pytest-randomly ; extra == 'test-randomorder'\", \"sphinx >=5.3.0 ; extra == 'docs'\", \"sphinx-rtd-theme >=3.0.0 ; python_version >= '3.8' and extra == 'docs'\", \"pyenchant >=3 ; extra == 'docstest'\", \"readme-renderer >=30.0 ; extra == 'docstest'\", \"sphinxcontrib-spelling >=7.3.1 ; extra == 'docstest'\", \"build >=1.0.0 ; extra == 'sdist'\", \"ruff >=0.3.6 ; extra == 'pep8test'\", \"mypy >=1.4 ; extra == 'pep8test'\", \"check-sdist ; python_version >= '3.8' and extra == 'pep8test'\", \"click >=8.0.1 ; extra == 'pep8test'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ecdsa",
+      "version": "0.19.2",
+      "bom-ref": "python:esp-idf:ecdsa",
+      "purl": "pkg:pypi/ecdsa@0.19.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "c0a5fc4c1adcc37bfb1cf466881e09cd0680524369c87a8094a71fac758bdf92"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"six>=1.9.0\", \"gmpy; extra == \\\"gmpy\\\"\", \"gmpy2; extra == \\\"gmpy2\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-coredump",
+      "version": "1.17.2",
+      "bom-ref": "python:esp-idf:esp-coredump",
+      "purl": "pkg:pypi/esp-coredump@1.17.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "840d147f6dbeae7c9b2126d3230bb9cefaae82400ac6ee8339780359010ea572"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"construct~=2.10\", \"pygdbmi>=0.9.0.2\", \"esptool\", \"esp-pylib[cli]>=1.1.4\", \"click<9\", \"rich-click\", \"rich\", \"pre-commit; extra == \\\"dev\\\"\", \"commitizen; extra == \\\"dev\\\"\", \"czespressif>=1.3.1; extra == \\\"dev\\\"\", \"coverage[toml]; extra == \\\"test\\\"\", \"pytest; extra == \\\"test\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf-diag",
+      "version": "0.2.0",
+      "bom-ref": "python:esp-idf:esp-idf-diag",
+      "purl": "pkg:pypi/esp-idf-diag@0.2.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "068109070a43cf4571ba2f2a18c7274dbc29682d867c0555d71f18fd0d87e94d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"PyYAML\", \"rich\", \"pre-commit; extra == \\\"dev\\\"\", \"commitizen; extra == \\\"dev\\\"\", \"czespressif>=1.3.1; extra == \\\"dev\\\"\", \"pytest; extra == \\\"dev\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf-kconfig",
+      "version": "2.5.4",
+      "bom-ref": "python:esp-idf:esp-idf-kconfig",
+      "purl": "pkg:pypi/esp-idf-kconfig@2.5.4",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "ad4ba09e00d0f8396a476b4404d5486a4597107f053907ca72482fd2d068575b"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"windows-curses ; sys_platform == \\\"win32\\\" and python_version < \\\"3.13\\\"\", \"windows-curses >=2.4.1 ; sys_platform == \\\"win32\\\" and python_version >= \\\"3.13\\\"\", \"commitizen ; extra == 'dev'\", \"pre-commit ; extra == 'dev'\", \"pexpect ; extra == 'dev'\", \"pyparsing ; extra == 'dev'\", \"pytest ; extra == 'dev'\", \"esp-docs ~=1.5 ; extra == 'docs'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf-monitor",
+      "version": "1.10.0",
+      "bom-ref": "python:esp-idf:esp-idf-monitor",
+      "purl": "pkg:pypi/esp-idf-monitor@1.10.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "e54e49b97ce44c8f74c5ee365cc9aa3d2b631fb54efee8c9c4bfbeb3a3139489"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pyserial>=3.3\", \"esp-coredump~=1.2\", \"esp-idf-panic-decoder~=1.4\", \"pyelftools\", \"esp-pylib[cli,serial]>=1.1.1\", \"rich\", \"rich-click\", \"pre-commit; extra == \\\"dev\\\"\", \"czespressif; python_version >= \\\"3.9\\\" and extra == \\\"dev\\\"\", \"coverage[toml]; extra == \\\"dev\\\"\", \"esp-pylib[ide]; python_version >= \\\"3.8\\\" and extra == \\\"ide\\\"\", \"websocket-client; python_version < \\\"3.8\\\" and extra == \\\"ide\\\"\", \"SimpleWebSocketServer; extra == \\\"target-test\\\"\", \"pytest; extra == \\\"target-test\\\"\", \"pytest_embedded; extra == \\\"target-test\\\"\", \"pytest_embedded_idf; extra == \\\"target-test\\\"\", \"pytest_embedded_serial_esp; extra == \\\"target-test\\\"\", \"idf_build_apps; extra == \\\"target-test\\\"\", \"idf-component-manager; extra == \\\"target-test\\\"\", \"pytest; extra == \\\"host-test\\\"\", \"pytest-rerunfailures; extra == \\\"host-test\\\"\", \"esptool; extra == \\\"host-test\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp_idf_nvs_partition_gen",
+      "version": "0.1.9",
+      "bom-ref": "python:esp-idf:esp-idf-nvs-partition-gen",
+      "purl": "pkg:pypi/esp-idf-nvs-partition-gen@0.1.9",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "88bf2e23eeeb8d3eeb8ef5af3bfccb4f15f28f8eee52a77fc67164bf18f14dba"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"cryptography\", \"pre-commit ; extra == 'dev'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp_idf_panic_decoder",
+      "version": "1.5.0",
+      "bom-ref": "python:esp-idf:esp-idf-panic-decoder",
+      "purl": "pkg:pypi/esp-idf-panic-decoder@1.5.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "db419a717de3ce1d5093b574d7b091f857b72009c4f85a9b672cc1188ee1df17"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pyelftools\", \"pyparsing\", \"pre-commit; extra == \\\"dev\\\"\", \"czespressif; extra == \\\"dev\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-idf-size",
+      "version": "1.7.1",
+      "bom-ref": "python:esp-idf:esp-idf-size",
+      "purl": "pkg:pypi/esp-idf-size@1.7.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "6094b3ca4ad2c6495b343c30abb81849e1afb2f2b5236feeb9c7aa9dcb21e2c1"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pyyaml\", \"rich\", \"pre-commit; extra == \\\"dev\\\"\", \"coverage; extra == \\\"dev\\\"\", \"jsonschema; extra == \\\"dev\\\"\", \"pytest; extra == \\\"dev\\\"\", \"pytest-cov; extra == \\\"dev\\\"\", \"commitizen; extra == \\\"dev\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esp-pylib",
+      "version": "1.2.0",
+      "bom-ref": "python:esp-idf:esp-pylib",
+      "purl": "pkg:pypi/esp-pylib@1.2.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "5ed01d78f58d892b9e5ff91d4870a3148a2485893471bf9a6ae81607ace415a1"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"rich\", \"pre-commit; extra == \\\"dev\\\"\", \"czespressif; extra == \\\"dev\\\"\", \"websockets>=12.0; python_version >= \\\"3.8\\\" and extra == \\\"ide\\\"\", \"pyserial>=3.3; extra == \\\"serial\\\"\", \"rich-click<2,>=1.7; extra == \\\"cli\\\"\", \"click<9,>=8.0; extra == \\\"cli\\\"\", \"pytest; extra == \\\"test\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "esptool",
+      "version": "4.12.0",
+      "bom-ref": "python:esp-idf:esptool",
+      "purl": "pkg:pypi/esptool@4.12.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "e6bc6301fff8a9cc129411027fec1f3d105bf4f14caa92473d569dae6d10ca25"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"bitstring!=4.2.0,>=3.1.6\", \"cryptography>=2.1.4\", \"ecdsa>=0.16.0\", \"cryptography<49.0.0; platform_system == \\\"Darwin\\\" and platform_machine == \\\"x86_64\\\"\", \"pyserial>=3.3\", \"reedsolo<1.8,>=1.5.3\", \"PyYAML>=5.1\", \"intelhex\", \"argcomplete>=3; sys_platform != \\\"win32\\\"\", \"pyelftools; extra == \\\"dev\\\"\", \"coverage~=6.0; extra == \\\"dev\\\"\", \"pre-commit; extra == \\\"dev\\\"\", \"pytest; extra == \\\"dev\\\"\", \"pytest-rerunfailures; extra == \\\"dev\\\"\", \"requests; extra == \\\"dev\\\"\", \"commitizen; extra == \\\"dev\\\"\", \"python-pkcs11; extra == \\\"hsm\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "freertos-gdb",
+      "version": "1.0.4",
+      "bom-ref": "python:esp-idf:freertos-gdb",
+      "purl": "pkg:pypi/freertos-gdb@1.0.4",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "492dc8a857bee170113be9609e77e6af514c36d430438c1d0ec843b9967dc450"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "idf-component-manager",
+      "version": "2.5.2",
+      "bom-ref": "python:esp-idf:idf-component-manager",
+      "purl": "pkg:pypi/idf-component-manager@2.5.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "d3bdbe9e5947a4f752be5dffa9e4e79742c5a6272d777895181327c4c6905b6c"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"psutil\", \"click\", \"colorama\", \"pyparsing\", \"ruamel.yaml\", \"requests\", \"requests-file\", \"requests-toolbelt\", \"tqdm\", \"jsonref\", \"pydantic!=2.12.0\", \"pydantic-core\", \"pydantic-settings\", \"pathvalidate\", \"typing-extensions; python_version < \\\"3.12\\\"\", \"truststore; python_version >= \\\"3.10\\\"\", \"importlib-metadata; python_version < \\\"3.8\\\"\", \"sphinx; extra == \\\"docs\\\"\", \"sphinx-click; extra == \\\"docs\\\"\", \"sphinx-copybutton; extra == \\\"docs\\\"\", \"sphinx-rtd-theme; extra == \\\"docs\\\"\", \"sphinx-tabs; extra == \\\"docs\\\"\", \"sphinx_collapse; extra == \\\"docs\\\"\", \"autodoc_pydantic; extra == \\\"docs\\\"\", \"docutils<0.22; extra == \\\"docs\\\"\", \"jinja2; extra == \\\"test\\\"\", \"jsonschema; extra == \\\"test\\\"\", \"pexpect; extra == \\\"test\\\"\", \"pytest; extra == \\\"test\\\"\", \"pytest-cov; extra == \\\"test\\\"\", \"pytest-mock; extra == \\\"test\\\"\", \"pytest-split; extra == \\\"test\\\"\", \"requests-mock; extra == \\\"test\\\"\", \"vcrpy; extra == \\\"test\\\"\", \"urllib3<2.3; extra == \\\"test\\\"\", \"commitizen; extra == \\\"dev\\\"\", \"deptry; extra == \\\"dev\\\"\", \"pre-commit; extra == \\\"dev\\\"\", \"idf-component-manager[dev,docs,test]; extra == \\\"all\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "version": "3.20",
+      "bom-ref": "python:esp-idf:idna",
+      "purl": "pkg:pypi/idna@3.20",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"ruff >= 0.16.0 ; extra == \\\"all\\\"\", \"mypy >= 1.11.2 ; extra == \\\"all\\\"\", \"ty >= 0.0.37 ; extra == \\\"all\\\"\", \"pytest >= 8.3.2 ; extra == \\\"all\\\"\", \"hypothesis >= 6.141.1 ; extra == \\\"all\\\"\", \"coverage >= 7.10.0 ; extra == \\\"all\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "intelhex",
+      "version": "2.3.0",
+      "bom-ref": "python:esp-idf:intelhex",
+      "purl": "pkg:pypi/intelhex@2.3.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "8447ddc7d988a46fd8febe24d4a8757753907c602a7d2d7ddc76c8b73df38596"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonref",
+      "version": "1.1.0",
+      "bom-ref": "python:esp-idf:jsonref",
+      "purl": "pkg:pypi/jsonref@1.1.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "f98db3890394fba23912faab86ad8f70ed564fc8c885298b636b270f28453e43"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "markdown-it-py",
+      "version": "4.2.0",
+      "bom-ref": "python:esp-idf:markdown-it-py",
+      "purl": "pkg:pypi/markdown-it-py@4.2.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "72c36ff516755443b1ecb61e17b2567a990230b49a504b0eb0c42d5f82448a9c"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"mdurl~=0.1\", \"psutil ; extra == \\\"benchmarking\\\"\", \"pytest ; extra == \\\"benchmarking\\\"\", \"pytest-benchmark ; extra == \\\"benchmarking\\\"\", \"commonmark~=0.9 ; extra == \\\"compare\\\"\", \"markdown~=3.4 ; extra == \\\"compare\\\"\", \"mistletoe~=1.0 ; extra == \\\"compare\\\"\", \"mistune~=3.0 ; extra == \\\"compare\\\"\", \"panflute~=2.3 ; extra == \\\"compare\\\"\", \"markdown-it-pyrs ; extra == \\\"compare\\\"\", \"linkify-it-py>=1,<3 ; extra == \\\"linkify\\\"\", \"mdit-py-plugins>=0.5.0 ; extra == \\\"plugins\\\"\", \"gprof2dot ; extra == \\\"profiling\\\"\", \"mdit-py-plugins>=0.5.0 ; extra == \\\"rtd\\\"\", \"myst-parser ; extra == \\\"rtd\\\"\", \"pyyaml ; extra == \\\"rtd\\\"\", \"sphinx ; extra == \\\"rtd\\\"\", \"sphinx-copybutton ; extra == \\\"rtd\\\"\", \"sphinx-design ; extra == \\\"rtd\\\"\", \"sphinx-book-theme~=1.0 ; extra == \\\"rtd\\\"\", \"jupyter_sphinx ; extra == \\\"rtd\\\"\", \"ipykernel ; extra == \\\"rtd\\\"\", \"coverage ; extra == \\\"testing\\\"\", \"pytest ; extra == \\\"testing\\\"\", \"pytest-cov ; extra == \\\"testing\\\"\", \"pytest-regressions ; extra == \\\"testing\\\"\", \"pytest-timeout ; extra == \\\"testing\\\"\", \"requests ; extra == \\\"testing\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "bom-ref": "python:esp-idf:mdurl",
+      "purl": "pkg:pypi/mdurl@0.1.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "packaging",
+      "version": "26.3",
+      "bom-ref": "python:esp-idf:packaging",
+      "purl": "pkg:pypi/packaging@26.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pathvalidate",
+      "version": "3.3.1",
+      "bom-ref": "python:esp-idf:pathvalidate",
+      "purl": "pkg:pypi/pathvalidate@3.3.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "3eec1267d139476942b2c6bf904d2f57271bcd12e45fc42397d1f2620426ae11"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"sphinx_rtd_theme>=1.2.2; extra == \\\"docs\\\"\", \"Sphinx>=2.4; extra == \\\"docs\\\"\", \"urllib3<2; extra == \\\"docs\\\"\", \"readmemaker>=1.2.0; extra == \\\"readme\\\"\", \"path<18,>=13; extra == \\\"readme\\\"\", \"allpairspy>=2; extra == \\\"test\\\"\", \"click>=6.2; extra == \\\"test\\\"\", \"Faker>=1.0.8; extra == \\\"test\\\"\", \"pytest>=6.0.1; extra == \\\"test\\\"\", \"pytest-md-report>=0.6.2; extra == \\\"test\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "26.2.1",
+      "bom-ref": "python:esp-idf:pip",
+      "purl": "pkg:pypi/pip@26.2.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "3a561005822841f2c45f442f6c7a7505172c8c376c9fe274d876c8ac912968cb"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "psutil",
+      "version": "7.2.2",
+      "bom-ref": "python:esp-idf:psutil",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "510303b5ee24fa738aea8e2be19727ed26a33a9cf2e1c45d116e62cb55064d19"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"psleak; extra == \\\"dev\\\"\", \"pytest; extra == \\\"dev\\\"\", \"pytest-instafail; extra == \\\"dev\\\"\", \"pytest-xdist; extra == \\\"dev\\\"\", \"setuptools; extra == \\\"dev\\\"\", \"pywin32; (os_name == \\\"nt\\\" and implementation_name != \\\"pypy\\\") and extra == \\\"dev\\\"\", \"wheel; (os_name == \\\"nt\\\" and implementation_name != \\\"pypy\\\") and extra == \\\"dev\\\"\", \"wmi; (os_name == \\\"nt\\\" and implementation_name != \\\"pypy\\\") and extra == \\\"dev\\\"\", \"abi3audit; extra == \\\"dev\\\"\", \"black; extra == \\\"dev\\\"\", \"check-manifest; extra == \\\"dev\\\"\", \"coverage; extra == \\\"dev\\\"\", \"packaging; extra == \\\"dev\\\"\", \"pylint; extra == \\\"dev\\\"\", \"pyperf; extra == \\\"dev\\\"\", \"pypinfo; extra == \\\"dev\\\"\", \"pytest-cov; extra == \\\"dev\\\"\", \"requests; extra == \\\"dev\\\"\", \"rstcheck; extra == \\\"dev\\\"\", \"ruff; extra == \\\"dev\\\"\", \"sphinx; extra == \\\"dev\\\"\", \"sphinx_rtd_theme; extra == \\\"dev\\\"\", \"toml-sort; extra == \\\"dev\\\"\", \"twine; extra == \\\"dev\\\"\", \"validate-pyproject[all]; extra == \\\"dev\\\"\", \"virtualenv; extra == \\\"dev\\\"\", \"vulture; extra == \\\"dev\\\"\", \"wheel; extra == \\\"dev\\\"\", \"colorama; os_name == \\\"nt\\\" and extra == \\\"dev\\\"\", \"pyreadline3; os_name == \\\"nt\\\" and extra == \\\"dev\\\"\", \"psleak; extra == \\\"test\\\"\", \"pytest; extra == \\\"test\\\"\", \"pytest-instafail; extra == \\\"test\\\"\", \"pytest-xdist; extra == \\\"test\\\"\", \"setuptools; extra == \\\"test\\\"\", \"pywin32; (os_name == \\\"nt\\\" and implementation_name != \\\"pypy\\\") and extra == \\\"test\\\"\", \"wheel; (os_name == \\\"nt\\\" and implementation_name != \\\"pypy\\\") and extra == \\\"test\\\"\", \"wmi; (os_name == \\\"nt\\\" and implementation_name != \\\"pypy\\\") and extra == \\\"test\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyclang",
+      "version": "0.7.0",
+      "bom-ref": "python:esp-idf:pyclang",
+      "purl": "pkg:pypi/pyclang@0.7.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "c50bed3a40dbd1486f6d627bcc82ca229765e6d116bf4e23ec6a55b3629843ef"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"esp-pylib[cli]>=1.1.1\", \"rich\", \"codereport~=0.4; extra == \\\"html\\\"\", \"setuptools<82; extra == \\\"html\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pycparser",
+      "version": "3.11",
+      "bom-ref": "python:esp-idf:pycparser",
+      "purl": "pkg:pypi/pycparser@3.11",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "e3a74c846648bb55f4f907284b745e2003b87b96d9c9d17a8a50cf37804541c9"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic",
+      "version": "2.14.1",
+      "bom-ref": "python:esp-idf:pydantic",
+      "purl": "pkg:pypi/pydantic@2.14.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "4d4c8e8d5e6a27d5208f0d7949f25628e6747133034969d4d1399b1ad5394036"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"annotated-types>=0.6.0\", \"pydantic-core==2.50.1\", \"typing-extensions>=4.16.0\", \"typing-inspection>=0.4.4\", \"email-validator>=2.0.0; extra == 'email'\", \"tzdata; (platform_system == 'Windows') and extra == 'timezone'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic_core",
+      "version": "2.50.1",
+      "bom-ref": "python:esp-idf:pydantic-core",
+      "purl": "pkg:pypi/pydantic-core@2.50.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "ae6817764b603fa2300cd31b9566ecc33476df46163c4150fffc353121a166f2"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"typing-extensions>=4.16.0\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pydantic-settings",
+      "version": "2.16.0",
+      "bom-ref": "python:esp-idf:pydantic-settings",
+      "purl": "pkg:pypi/pydantic-settings@2.16.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "470656112388bca95fd7d27b8954fda1f11dd6579563cfb9c0ea0445d1746b77"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pydantic>=2.7.0\", \"python-dotenv>=1.2.2\", \"typing-extensions>=4.0.0\", \"typing-inspection>=0.4.0\", \"boto3>=1.35.0; extra == 'aws-secrets-manager'\", \"boto3>=1.35.0; extra == 'aws-systems-manager'\", \"azure-identity>=1.16.0; extra == 'azure-key-vault'\", \"azure-keyvault-secrets>=4.8.0; extra == 'azure-key-vault'\", \"google-cloud-secret-manager>=2.23.1; extra == 'gcp-secret-manager'\", \"pyyaml>=6.0.1; extra == 'yaml'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyelftools",
+      "version": "0.33",
+      "bom-ref": "python:esp-idf:pyelftools",
+      "purl": "pkg:pypi/pyelftools@0.33",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "dbbb739509c795b8b7e700057880a88365218bb1c7216b198a22c97c8aedce62"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pygdbmi",
+      "version": "0.11.0.0",
+      "bom-ref": "python:esp-idf:pygdbmi",
+      "purl": "pkg:pypi/pygdbmi@0.11.0.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "efb825d44e3cd515618508e1eed68bda4aaff98072fbda54d255c094ff22cd72"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Pygments",
+      "version": "2.21.0",
+      "bom-ref": "python:esp-idf:pygments",
+      "purl": "pkg:pypi/pygments@2.21.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"colorama>=0.4.6; extra == 'windows-terminal'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyparsing",
+      "version": "3.2.5",
+      "bom-ref": "python:esp-idf:pyparsing",
+      "purl": "pkg:pypi/pyparsing@3.2.5",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "cd543f26f0f59ac7b446f57cc91e8def7a3eb735fdd5e91c4e402b8725696eba"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"railroad-diagrams ; extra == \\\"diagrams\\\"\", \"jinja2 ; extra == \\\"diagrams\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pyserial",
+      "version": "3.5",
+      "bom-ref": "python:esp-idf:pyserial",
+      "purl": "pkg:pypi/pyserial@3.5",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "42a8ab7e94ef0b7baa7e94cdac65d6b9254c608476f630120c990007bf472943"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"hidapi; extra == 'cp2110'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "bom-ref": "python:esp-idf:python-dotenv",
+      "purl": "pkg:pypi/python-dotenv@1.2.4",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "87cfee6042412d48df1100ea7822684988c3f2b79de7a250f4717f4df3026d6f"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"click>=5.0; extra == \\\"cli\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "bom-ref": "python:esp-idf:pyyaml",
+      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "03c3b415ed38d09faedc49360e930769b40c58f68585e6de00e2e4916a858d34"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "reedsolo",
+      "version": "1.7.0",
+      "bom-ref": "python:esp-idf:reedsolo",
+      "purl": "pkg:pypi/reedsolo@1.7.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "280d44942b09737aa52797afee4bb72b1687339078653af0b6bc58b8f7e57172"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "version": "2.34.2",
+      "bom-ref": "python:esp-idf:requests",
+      "purl": "pkg:pypi/requests@2.34.2",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"charset_normalizer<4,>=2\", \"idna<4,>=2.5\", \"urllib3<3,>=1.26\", \"certifi>=2023.5.7\", \"PySocks!=1.5.7,>=1.5.6; extra == \\\"socks\\\"\", \"chardet<8,>=3.0.2; extra == \\\"use-chardet-on-py3\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests-file",
+      "version": "3.0.1",
+      "bom-ref": "python:esp-idf:requests-file",
+      "purl": "pkg:pypi/requests-file@3.0.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "105ec607c4a90c119e788c0d143dd87d9f2cfd6fdbca8ea96da5e2aa56e4caae"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"requests>=1.0.0\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "bom-ref": "python:esp-idf:requests-toolbelt",
+      "purl": "pkg:pypi/requests-toolbelt@1.0.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "fa52f26237cc8d148d25c5746fdca499a56d0e765e69095cc3564a07cce23967"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"requests (<3.0.0,>=2.0.1)\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rich",
+      "version": "15.0.0",
+      "bom-ref": "python:esp-idf:rich",
+      "purl": "pkg:pypi/rich@15.0.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"ipywidgets (>=7.5.1,<9) ; extra == \\\"jupyter\\\"\", \"markdown-it-py (>=2.2.0)\", \"pygments (>=2.13.0,<3.0.0)\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rich-click",
+      "version": "1.9.9",
+      "bom-ref": "python:esp-idf:rich-click",
+      "purl": "pkg:pypi/rich-click@1.9.9",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "685d5a1b3365f5717c08b78c69c65b1fc07262bcd4f7f08e2d9a1d1f06d11dda"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"click>=8\", \"colorama; platform_system == \\\"Windows\\\"\", \"rich>=12\", \"typing-extensions>=4; python_version < \\\"3.11\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ruamel.yaml",
+      "version": "0.19.1",
+      "bom-ref": "python:esp-idf:ruamel-yaml",
+      "purl": "pkg:pypi/ruamel-yaml@0.19.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "1ecd311518266882ede8804686f758255d6dff89a71a646bb6970a69615e39f6"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"ruamel.yaml.clib; platform_python_implementation == \\\"CPython\\\" and extra == \\\"oldlibyaml\\\"\", \"ruamel.yaml.clibz>=0.3.7; platform_python_implementation == \\\"CPython\\\" and extra == \\\"libyaml\\\"\", \"ruamel.yaml.jinja2>=0.2; extra == \\\"jinja2\\\"\", \"ryd; extra == \\\"docs\\\"\", \"mercurial>5.7; extra == \\\"docs\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "setuptools",
+      "version": "84.0.0",
+      "bom-ref": "python:esp-idf:setuptools",
+      "purl": "pkg:pypi/setuptools@84.0.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "3ef2975718dd31cabdd5829455e9b868ca14dbf79ed8fed2de0af4e87347006e"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pytest!=8.1.*,>=6; extra == \\\"test\\\"\", \"virtualenv>=13.0.0; extra == \\\"test\\\"\", \"wheel>=0.44.0; extra == \\\"test\\\"\", \"pip>=19.1; extra == \\\"test\\\"\", \"packaging>=24.2; extra == \\\"test\\\"\", \"jaraco.envs>=2.2; extra == \\\"test\\\"\", \"pytest-xdist>=3; extra == \\\"test\\\"\", \"jaraco.path>=3.7.2; extra == \\\"test\\\"\", \"build[virtualenv]>=1.0.3; extra == \\\"test\\\"\", \"filelock>=3.4.0; extra == \\\"test\\\"\", \"ini2toml[lite]>=0.14; extra == \\\"test\\\"\", \"tomli-w>=1.0.0; extra == \\\"test\\\"\", \"pytest-timeout; extra == \\\"test\\\"\", \"pytest-perf; sys_platform != \\\"cygwin\\\" and extra == \\\"test\\\"\", \"jaraco.develop>=7.21; (python_version >= \\\"3.9\\\" and sys_platform != \\\"cygwin\\\") and extra == \\\"test\\\"\", \"pytest-home>=0.5; extra == \\\"test\\\"\", \"pytest-subprocess; extra == \\\"test\\\"\", \"pyproject-hooks!=1.1; extra == \\\"test\\\"\", \"jaraco.test>=5.5; extra == \\\"test\\\"\", \"sphinx>=3.5; extra == \\\"doc\\\"\", \"jaraco.packaging>=9.3; extra == \\\"doc\\\"\", \"rst.linker>=1.9; extra == \\\"doc\\\"\", \"furo; extra == \\\"doc\\\"\", \"sphinx-lint; extra == \\\"doc\\\"\", \"jaraco.tidelift>=1.4; extra == \\\"doc\\\"\", \"pygments-github-lexers==0.0.5; extra == \\\"doc\\\"\", \"sphinx-favicon; extra == \\\"doc\\\"\", \"sphinx-inline-tabs; extra == \\\"doc\\\"\", \"sphinx-reredirects; extra == \\\"doc\\\"\", \"sphinxcontrib-towncrier; extra == \\\"doc\\\"\", \"sphinx-notfound-page<2,>=1; extra == \\\"doc\\\"\", \"pyproject-hooks!=1.1; extra == \\\"doc\\\"\", \"towncrier<24.7; extra == \\\"doc\\\"\", \"packaging>=24.2; extra == \\\"core\\\"\", \"more_itertools>=8.8; extra == \\\"core\\\"\", \"jaraco.text>=3.7; extra == \\\"core\\\"\", \"importlib_metadata>=6; python_version < \\\"3.10\\\" and extra == \\\"core\\\"\", \"tomli>=2.0.1; python_version < \\\"3.11\\\" and extra == \\\"core\\\"\", \"wheel>=0.43.0; extra == \\\"core\\\"\", \"jaraco.functools>=4; extra == \\\"core\\\"\", \"more_itertools; extra == \\\"core\\\"\", \"pytest-checkdocs>=2.14; extra == \\\"check\\\"\", \"pytest-ruff>=0.2.1; sys_platform != \\\"cygwin\\\" and extra == \\\"check\\\"\", \"ruff>=0.13.0; sys_platform != \\\"cygwin\\\" and extra == \\\"check\\\"\", \"pytest-cov; extra == \\\"cover\\\"\", \"pytest-enabler>=3.4; extra == \\\"enabler\\\"\", \"pytest-mypy>=1.0.1; platform_python_implementation != \\\"PyPy\\\" and extra == \\\"type\\\"\", \"mypy==1.18.*; extra == \\\"type\\\"\", \"importlib_metadata>=7.0.2; python_version < \\\"3.10\\\" and extra == \\\"type\\\"\", \"jaraco.develop>=7.21; sys_platform != \\\"cygwin\\\" and extra == \\\"type\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "six",
+      "version": "1.17.0",
+      "bom-ref": "python:esp-idf:six",
+      "purl": "pkg:pypi/six@1.17.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tibs",
+      "version": "0.5.7",
+      "bom-ref": "python:esp-idf:tibs",
+      "purl": "pkg:pypi/tibs@0.5.7",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "fd17d7a634941ff64f330db0f46aa5f4cecbac8a264087db88f1ec4d8b7d83f1"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"pytest>=9.0.0 ; extra == 'dev'\", \"hypothesis>=6.151.0 ; extra == 'dev'\", \"pytest-benchmark>=5.2.0 ; extra == 'dev'\", \"pyright>=1.1.389 ; extra == 'dev'\", \"build ; extra == 'dev'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "tqdm",
+      "version": "4.70.1",
+      "bom-ref": "python:esp-idf:tqdm",
+      "purl": "pkg:pypi/tqdm@4.70.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "a5da70b966afea3a759716041bad7187f2ece02c22348cf9e7c0a512bbf15f57"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"colorama; platform_system == \\\"Windows\\\"\", \"requests; extra == \\\"discord\\\"\", \"envwrap; extra == \\\"discord\\\"\", \"slack-sdk; extra == \\\"slack\\\"\", \"envwrap; extra == \\\"slack\\\"\", \"requests; extra == \\\"telegram\\\"\", \"envwrap; extra == \\\"telegram\\\"\", \"ipywidgets>=6; extra == \\\"notebook\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "truststore",
+      "version": "0.10.5",
+      "bom-ref": "python:esp-idf:truststore",
+      "purl": "pkg:pypi/truststore@0.10.5",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "1fd496f290853214e630d96f7163d2dd916f84ebe634b58aa827d6853e8f8610"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "bom-ref": "python:esp-idf:typing-extensions",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "bom-ref": "python:esp-idf:typing-inspection",
+      "purl": "pkg:pypi/typing-inspection@0.4.4",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "bad3d9e6342ef6750cf5128ec942327b8bebdce0b6e4d6f67cb15b27ae5118da"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"typing-extensions>=4.15.0\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "urllib3",
+      "version": "1.26.20",
+      "bom-ref": "python:esp-idf:urllib3",
+      "purl": "pkg:pypi/urllib3@1.26.20",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "7c01339f31eda983b7292add19608afe2db7dcbebc7ed29152537b2a4689179f"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"brotlicffi>=0.8.0; ((os_name != \\\"nt\\\" or python_version >= \\\"3\\\") and platform_python_implementation != \\\"CPython\\\") and extra == \\\"brotli\\\"\", \"brotli==1.0.9; (os_name != \\\"nt\\\" and python_version < \\\"3\\\" and platform_python_implementation == \\\"CPython\\\") and extra == \\\"brotli\\\"\", \"brotlipy>=0.6.0; (os_name == \\\"nt\\\" and python_version < \\\"3\\\") and extra == \\\"brotli\\\"\", \"brotli>=1.0.9; (python_version >= \\\"3\\\" and platform_python_implementation == \\\"CPython\\\") and extra == \\\"brotli\\\"\", \"pyOpenSSL>=0.14; extra == \\\"secure\\\"\", \"cryptography>=1.3.4; extra == \\\"secure\\\"\", \"idna>=2.0.0; extra == \\\"secure\\\"\", \"certifi; extra == \\\"secure\\\"\", \"urllib3-secure-extra; extra == \\\"secure\\\"\", \"ipaddress; python_version == \\\"2.7\\\" and extra == \\\"secure\\\"\", \"PySocks!=1.5.7,<2.0,>=1.5.6; extra == \\\"socks\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "attrs",
+      "version": "26.1.0",
+      "bom-ref": "python:qemu:attrs",
+      "purl": "pkg:pypi/attrs@26.1.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "cmake",
+      "version": "3.30.9",
+      "bom-ref": "python:qemu:cmake",
+      "purl": "pkg:pypi/cmake@3.30.9",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "0a36862c9a66ca24e167b491f68600b0830bb235bc859b4df65e93e267d30517"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"importlib_metadata>=1.4; python_version < \\\"3.8\\\"\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "distlib",
+      "version": "0.4.3",
+      "bom-ref": "python:qemu:distlib",
+      "purl": "pkg:pypi/distlib@0.4.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "6c988f8c23faa0ef8734f6863b32976d65f5851333161e8a8df3d80fc57e080d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "filelock",
+      "version": "3.32.7",
+      "bom-ref": "python:qemu:filelock",
+      "purl": "pkg:pypi/filelock@3.32.7",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "8ca3e60f5144b556a3e5ed85cdf45ad708f28f1358be397ce9b052d8b450a363"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema",
+      "version": "4.25.1",
+      "bom-ref": "python:qemu:jsonschema",
+      "purl": "pkg:pypi/jsonschema@4.25.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "31f83c1579e46e1af62269cefa5d83534ef155f3ee21914f7881bbd544bc125c"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"attrs>=22.2.0\", \"jsonschema-specifications>=2023.03.6\", \"referencing>=0.28.4\", \"rpds-py>=0.7.1\", \"fqdn; extra == 'format'\", \"idna; extra == 'format'\", \"isoduration; extra == 'format'\", \"jsonpointer>1.13; extra == 'format'\", \"rfc3339-validator; extra == 'format'\", \"rfc3987; extra == 'format'\", \"uri-template; extra == 'format'\", \"webcolors>=1.11; extra == 'format'\", \"fqdn; extra == 'format-nongpl'\", \"idna; extra == 'format-nongpl'\", \"isoduration; extra == 'format-nongpl'\", \"jsonpointer>1.13; extra == 'format-nongpl'\", \"rfc3339-validator; extra == 'format-nongpl'\", \"rfc3986-validator>0.1.0; extra == 'format-nongpl'\", \"rfc3987-syntax>=1.1.0; extra == 'format-nongpl'\", \"uri-template; extra == 'format-nongpl'\", \"webcolors>=24.6.0; extra == 'format-nongpl'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "bom-ref": "python:qemu:jsonschema-specifications",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"referencing>=0.31.0\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "meson",
+      "version": "1.5.0",
+      "bom-ref": "python:qemu:meson",
+      "purl": "pkg:pypi/meson@1.5.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "a5e5cf1febbafc1fe703295770536a1bd393c68b7174028686b17ce8ebc29932"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"ninja >=1.8.2 ; extra == 'ninja'\", \"tqdm ; extra == 'progress'\", \"mypy ; extra == 'typing'\", \"typing-extensions ; (python_version < \\\"3.8\\\") and extra == 'typing'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ninja",
+      "version": "1.13.0",
+      "bom-ref": "python:qemu:ninja",
+      "purl": "pkg:pypi/ninja@1.13.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "8d76fc4e382cedcd22bcaeaa748af39b3fa7931b72442396d15cb181659d0a4e"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pip",
+      "version": "25.0.1",
+      "bom-ref": "python:qemu:pip",
+      "purl": "pkg:pypi/pip@25.0.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "4fa7318cf30f979db7cec45c12cbbc2b4f88a15f12eefbf59a6291d0a03af926"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "platformdirs",
+      "version": "4.13.1",
+      "bom-ref": "python:qemu:platformdirs",
+      "purl": "pkg:pypi/platformdirs@4.13.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "da6bdcb4923830ef4d26a956f52dd313fcb5f23be5170b20622ae9440877c1e9"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "pycotap",
+      "version": "1.3.1",
+      "bom-ref": "python:qemu:pycotap",
+      "purl": "pkg:pypi/pycotap@1.3.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "5e7bbd6152b9d56dd1322beb3892675b71d351717511168b0820ecbc00cebf4d"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "referencing",
+      "version": "0.37.0",
+      "bom-ref": "python:qemu:referencing",
+      "purl": "pkg:pypi/referencing@0.37.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"attrs>=22.2.0\", \"rpds-py>=0.7.0\", \"typing-extensions>=4.4.0; python_version < '3.13'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "bom-ref": "python:qemu:rpds-py",
+      "purl": "pkg:pypi/rpds-py@2026.9.1",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "bom-ref": "python:qemu:typing-extensions",
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "virtualenv",
+      "version": "20.35.3",
+      "bom-ref": "python:qemu:virtualenv",
+      "purl": "pkg:pypi/virtualenv@20.35.3",
+      "properties": [
+        {
+          "name": "sensehub:installed-metadata-sha256",
+          "value": "3b2e44750cc1e4f08c92c422c40e6e881bed9679f05553db91e7e9da54f5528c"
+        },
+        {
+          "name": "sensehub:requires-dist",
+          "value": "[\"distlib<1,>=0.3.7\", \"filelock<4,>=3.12.2\", \"importlib-metadata>=6.6; python_version < '3.8'\", \"platformdirs<5,>=3.9.1\", \"typing-extensions>=4.13.2; python_version < '3.11'\", \"furo>=2023.7.26; extra == 'docs'\", \"proselint>=0.13; extra == 'docs'\", \"sphinx!=7.3,>=7.1.2; extra == 'docs'\", \"sphinx-argparse>=0.4; extra == 'docs'\", \"sphinxcontrib-towncrier>=0.2.1a0; extra == 'docs'\", \"towncrier>=23.6; extra == 'docs'\", \"covdefaults>=2.3; extra == 'test'\", \"coverage-enable-subprocess>=1; extra == 'test'\", \"coverage>=7.2.7; extra == 'test'\", \"flaky>=3.7; extra == 'test'\", \"packaging>=23.1; extra == 'test'\", \"pytest-env>=0.8.2; extra == 'test'\", \"pytest-freezer>=0.4.8; (platform_python_implementation == 'PyPy' or platform_python_implementation == 'GraalVM' or (platform_python_implementation == 'CPython' and sys_platform == 'win32' and python_version >= '3.13')) and extra == 'test'\", \"pytest-mock>=3.11.1; extra == 'test'\", \"pytest-randomly>=3.12; extra == 'test'\", \"pytest-timeout>=2.1; extra == 'test'\", \"pytest>=7.4; extra == 'test'\", \"setuptools>=68; extra == 'test'\", \"time-machine>=2.10; (platform_python_implementation == 'CPython') and extra == 'test'\"]"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "qemu/berkeley-softfloat-3",
+      "version": "b64af41c3276f97f0e181920400ee056b9c88037",
+      "bom-ref": "qemu-subproject:berkeley-softfloat-3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://gitlab.com/qemu-project/berkeley-softfloat-3.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "qemu/berkeley-testfloat-3",
+      "version": "e7af9751d9f9fd3b47911f51a5cfd08af256a9ab",
+      "bom-ref": "qemu-subproject:berkeley-testfloat-3",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://gitlab.com/qemu-project/berkeley-testfloat-3.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "qemu/dtc",
+      "version": "b6910bec11614980a21e46fbccc35934b671bd81",
+      "bom-ref": "qemu-subproject:dtc",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://gitlab.com/qemu-project/dtc.git"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "qemu/keycodemapdb",
+      "version": "f5772a62ec52591ff6870b7e8ef32482371f22c6",
+      "bom-ref": "qemu-subproject:keycodemapdb",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://gitlab.com/qemu-project/keycodemapdb.git"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "CPython (python-build-standalone)",
+      "version": "3.12.12+20260211",
+      "bom-ref": "runtime:cpython",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3008abbb48c1e2b0fa3072ae72334b9b352e1346ea3a20d34126a455f0c7bc66"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/astral-sh/python-build-standalone/releases/tag/20260211"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:hash-target",
+          "value": "installed base interpreter executable, not distribution archive"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "name": "ESP-IDF",
+      "version": "fcae32885b0296b32044cb99ecbdc50d98dddb83",
+      "bom-ref": "source:esp-idf",
+      "purl": "pkg:github/espressif/esp-idf@fcae32885b0296b32044cb99ecbdc50d98dddb83",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-idf.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "fcae32885b0296b32044cb99ecbdc50d98dddb83"
+        },
+        {
+          "name": "sensehub:role",
+          "value": "build-source"
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "name": "Espressif QEMU + SenseHub GPIO",
+      "version": "febae182e132e4055529be423a818225ebddaa3a",
+      "bom-ref": "source:qemu",
+      "purl": "pkg:github/espressif/qemu@febae182e132e4055529be423a818225ebddaa3a",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/qemu.git"
+        }
+      ],
+      "properties": [
+        {
+          "name": "sensehub:git-revision",
+          "value": "febae182e132e4055529be423a818225ebddaa3a"
+        },
+        {
+          "name": "sensehub:role",
+          "value": "build-source"
+        },
+        {
+          "name": "sensehub:tracked-overlay-diff-sha256",
+          "value": "c27302ef5f63dbc84bf54cd371f5a28a2f8084bd8103993666da9fa8f1b9a37d"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "artifact:ESP32 ROM",
+      "dependsOn": []
+    },
+    {
+      "ref": "artifact:gpio-loopback ELF",
+      "dependsOn": []
+    },
+    {
+      "ref": "artifact:gpio-loopback flash image",
+      "dependsOn": []
+    },
+    {
+      "ref": "artifact:qemu-system-xtensa",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libgcrypt20",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libgcrypt20-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libgio-2.0-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libglib2.0-0t64",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libglib2.0-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libglib2.0-dev-bin",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libgpg-error-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libgpg-error0",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libpcre2-8-0",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libpcre2-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libpixman-1-0",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libpixman-1-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libslirp-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libslirp0",
+      "dependsOn": []
+    },
+    {
+      "ref": "deb:libsysprof-capture-4-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "esp-tool:esp-rom-elfs",
+      "dependsOn": []
+    },
+    {
+      "ref": "esp-tool:esp32ulp-elf",
+      "dependsOn": []
+    },
+    {
+      "ref": "esp-tool:openocd-esp32",
+      "dependsOn": []
+    },
+    {
+      "ref": "esp-tool:xtensa-esp-elf",
+      "dependsOn": []
+    },
+    {
+      "ref": "esp-tool:xtensa-esp-elf-gdb",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bootloader/subproject/components/micro-ecc/micro-ecc",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/controller/lib_esp32",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/controller/lib_esp32c2/esp32c2-bt-lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/controller/lib_esp32c3_family",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/controller/lib_esp32c5/esp32c5-bt-lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/controller/lib_esp32c6/esp32c6-bt-lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/controller/lib_esp32h2/esp32h2-bt-lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/esp_ble_mesh/lib/lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/bt/host/nimble/nimble",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/cmock/CMock",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/cmock/CMock/vendor/c_exception",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/cmock/CMock/vendor/unity",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/esp_coex/lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/esp_phy/lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/esp_wifi/lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/heap/tlsf",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/json/cJSON",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/lwip/lwip",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/mbedtls/mbedtls",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/mqtt/esp-mqtt",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/openthread/lib",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/openthread/openthread",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/protobuf-c/protobuf-c",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/spiffs/spiffs",
+      "dependsOn": []
+    },
+    {
+      "ref": "git:esp-idf/components/unity/unity",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:binutils",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:gcc-16",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:git",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libatomic1",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libc6",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libc6-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libcapstone-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libcapstone5",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libgmp-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libgmp10",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libncurses-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libncursesw6",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:libtinfo6",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:pkgconf",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:zlib1g",
+      "dependsOn": []
+    },
+    {
+      "ref": "host:zlib1g-dev",
+      "dependsOn": []
+    },
+    {
+      "ref": "overlay:esp32_gpio.c",
+      "dependsOn": []
+    },
+    {
+      "ref": "overlay:esp32_gpio.h",
+      "dependsOn": []
+    },
+    {
+      "ref": "overlay:sensehub_gpio_core.h",
+      "dependsOn": []
+    },
+    {
+      "ref": "python-env:bootstrap",
+      "dependsOn": [
+        "python:bootstrap:attrs",
+        "python:bootstrap:cmake",
+        "python:bootstrap:distlib",
+        "python:bootstrap:filelock",
+        "python:bootstrap:jsonschema",
+        "python:bootstrap:jsonschema-specifications",
+        "python:bootstrap:ninja",
+        "python:bootstrap:pip",
+        "python:bootstrap:platformdirs",
+        "python:bootstrap:referencing",
+        "python:bootstrap:rpds-py",
+        "python:bootstrap:typing-extensions",
+        "python:bootstrap:virtualenv",
+        "runtime:cpython"
+      ]
+    },
+    {
+      "ref": "python-env:esp-idf",
+      "dependsOn": [
+        "python:esp-idf:annotated-types",
+        "python:esp-idf:argcomplete",
+        "python:esp-idf:bitarray",
+        "python:esp-idf:bitstring",
+        "python:esp-idf:certifi",
+        "python:esp-idf:cffi",
+        "python:esp-idf:charset-normalizer",
+        "python:esp-idf:click",
+        "python:esp-idf:colorama",
+        "python:esp-idf:construct",
+        "python:esp-idf:cryptography",
+        "python:esp-idf:ecdsa",
+        "python:esp-idf:esp-coredump",
+        "python:esp-idf:esp-idf-diag",
+        "python:esp-idf:esp-idf-kconfig",
+        "python:esp-idf:esp-idf-monitor",
+        "python:esp-idf:esp-idf-nvs-partition-gen",
+        "python:esp-idf:esp-idf-panic-decoder",
+        "python:esp-idf:esp-idf-size",
+        "python:esp-idf:esp-pylib",
+        "python:esp-idf:esptool",
+        "python:esp-idf:freertos-gdb",
+        "python:esp-idf:idf-component-manager",
+        "python:esp-idf:idna",
+        "python:esp-idf:intelhex",
+        "python:esp-idf:jsonref",
+        "python:esp-idf:markdown-it-py",
+        "python:esp-idf:mdurl",
+        "python:esp-idf:packaging",
+        "python:esp-idf:pathvalidate",
+        "python:esp-idf:pip",
+        "python:esp-idf:psutil",
+        "python:esp-idf:pyclang",
+        "python:esp-idf:pycparser",
+        "python:esp-idf:pydantic",
+        "python:esp-idf:pydantic-core",
+        "python:esp-idf:pydantic-settings",
+        "python:esp-idf:pyelftools",
+        "python:esp-idf:pygdbmi",
+        "python:esp-idf:pygments",
+        "python:esp-idf:pyparsing",
+        "python:esp-idf:pyserial",
+        "python:esp-idf:python-dotenv",
+        "python:esp-idf:pyyaml",
+        "python:esp-idf:reedsolo",
+        "python:esp-idf:requests",
+        "python:esp-idf:requests-file",
+        "python:esp-idf:requests-toolbelt",
+        "python:esp-idf:rich",
+        "python:esp-idf:rich-click",
+        "python:esp-idf:ruamel-yaml",
+        "python:esp-idf:setuptools",
+        "python:esp-idf:six",
+        "python:esp-idf:tibs",
+        "python:esp-idf:tqdm",
+        "python:esp-idf:truststore",
+        "python:esp-idf:typing-extensions",
+        "python:esp-idf:typing-inspection",
+        "python:esp-idf:urllib3",
+        "runtime:cpython"
+      ]
+    },
+    {
+      "ref": "python-env:qemu",
+      "dependsOn": [
+        "python:qemu:attrs",
+        "python:qemu:cmake",
+        "python:qemu:distlib",
+        "python:qemu:filelock",
+        "python:qemu:jsonschema",
+        "python:qemu:jsonschema-specifications",
+        "python:qemu:meson",
+        "python:qemu:ninja",
+        "python:qemu:pip",
+        "python:qemu:platformdirs",
+        "python:qemu:pycotap",
+        "python:qemu:referencing",
+        "python:qemu:rpds-py",
+        "python:qemu:typing-extensions",
+        "python:qemu:virtualenv",
+        "runtime:cpython"
+      ]
+    },
+    {
+      "ref": "python:bootstrap:attrs",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:cmake",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:distlib",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:filelock",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:jsonschema",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:jsonschema-specifications",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:ninja",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:pip",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:platformdirs",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:referencing",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:rpds-py",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:typing-extensions",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:bootstrap:virtualenv",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:annotated-types",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:argcomplete",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:bitarray",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:bitstring",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:certifi",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:cffi",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:charset-normalizer",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:click",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:colorama",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:construct",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:cryptography",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:ecdsa",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-coredump",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-idf-diag",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-idf-kconfig",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-idf-monitor",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-idf-nvs-partition-gen",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-idf-panic-decoder",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-idf-size",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esp-pylib",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:esptool",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:freertos-gdb",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:idf-component-manager",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:idna",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:intelhex",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:jsonref",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:markdown-it-py",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:mdurl",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:packaging",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pathvalidate",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pip",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:psutil",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pyclang",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pycparser",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pydantic",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pydantic-core",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pydantic-settings",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pyelftools",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pygdbmi",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pygments",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pyparsing",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pyserial",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:python-dotenv",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:pyyaml",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:reedsolo",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:requests",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:requests-file",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:requests-toolbelt",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:rich",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:rich-click",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:ruamel-yaml",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:setuptools",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:six",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:tibs",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:tqdm",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:truststore",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:typing-extensions",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:typing-inspection",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:esp-idf:urllib3",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:attrs",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:cmake",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:distlib",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:filelock",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:jsonschema",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:jsonschema-specifications",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:meson",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:ninja",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:pip",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:platformdirs",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:pycotap",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:referencing",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:rpds-py",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:typing-extensions",
+      "dependsOn": []
+    },
+    {
+      "ref": "python:qemu:virtualenv",
+      "dependsOn": []
+    },
+    {
+      "ref": "qemu-subproject:berkeley-softfloat-3",
+      "dependsOn": []
+    },
+    {
+      "ref": "qemu-subproject:berkeley-testfloat-3",
+      "dependsOn": []
+    },
+    {
+      "ref": "qemu-subproject:dtc",
+      "dependsOn": []
+    },
+    {
+      "ref": "qemu-subproject:keycodemapdb",
+      "dependsOn": []
+    },
+    {
+      "ref": "runtime:cpython",
+      "dependsOn": []
+    },
+    {
+      "ref": "sensehub:emulator-build-environment",
+      "dependsOn": [
+        "artifact:gpio-loopback ELF",
+        "artifact:gpio-loopback flash image",
+        "deb:libgcrypt20",
+        "deb:libgcrypt20-dev",
+        "deb:libgio-2.0-dev",
+        "deb:libglib2.0-0t64",
+        "deb:libglib2.0-dev",
+        "deb:libglib2.0-dev-bin",
+        "deb:libgpg-error-dev",
+        "deb:libgpg-error0",
+        "deb:libpcre2-8-0",
+        "deb:libpcre2-dev",
+        "deb:libpixman-1-0",
+        "deb:libpixman-1-dev",
+        "deb:libslirp-dev",
+        "deb:libslirp0",
+        "deb:libsysprof-capture-4-dev",
+        "host:binutils",
+        "host:gcc-16",
+        "host:git",
+        "host:libatomic1",
+        "host:libc6",
+        "host:libc6-dev",
+        "host:libcapstone-dev",
+        "host:libcapstone5",
+        "host:libgmp-dev",
+        "host:libgmp10",
+        "host:libncurses-dev",
+        "host:libncursesw6",
+        "host:libtinfo6",
+        "host:pkgconf",
+        "host:zlib1g",
+        "host:zlib1g-dev",
+        "python-env:bootstrap",
+        "python-env:esp-idf",
+        "python-env:qemu",
+        "source:esp-idf",
+        "source:qemu"
+      ]
+    },
+    {
+      "ref": "source:esp-idf",
+      "dependsOn": [
+        "esp-tool:esp-rom-elfs",
+        "esp-tool:esp32ulp-elf",
+        "esp-tool:openocd-esp32",
+        "esp-tool:xtensa-esp-elf",
+        "esp-tool:xtensa-esp-elf-gdb",
+        "git:esp-idf/components/bootloader/subproject/components/micro-ecc/micro-ecc",
+        "git:esp-idf/components/bt/controller/lib_esp32",
+        "git:esp-idf/components/bt/controller/lib_esp32c2/esp32c2-bt-lib",
+        "git:esp-idf/components/bt/controller/lib_esp32c3_family",
+        "git:esp-idf/components/bt/controller/lib_esp32c5/esp32c5-bt-lib",
+        "git:esp-idf/components/bt/controller/lib_esp32c6/esp32c6-bt-lib",
+        "git:esp-idf/components/bt/controller/lib_esp32h2/esp32h2-bt-lib",
+        "git:esp-idf/components/bt/esp_ble_mesh/lib/lib",
+        "git:esp-idf/components/bt/host/nimble/nimble",
+        "git:esp-idf/components/cmock/CMock",
+        "git:esp-idf/components/cmock/CMock/vendor/c_exception",
+        "git:esp-idf/components/cmock/CMock/vendor/unity",
+        "git:esp-idf/components/esp_coex/lib",
+        "git:esp-idf/components/esp_phy/lib",
+        "git:esp-idf/components/esp_wifi/lib",
+        "git:esp-idf/components/heap/tlsf",
+        "git:esp-idf/components/json/cJSON",
+        "git:esp-idf/components/lwip/lwip",
+        "git:esp-idf/components/mbedtls/mbedtls",
+        "git:esp-idf/components/mqtt/esp-mqtt",
+        "git:esp-idf/components/openthread/lib",
+        "git:esp-idf/components/openthread/openthread",
+        "git:esp-idf/components/protobuf-c/protobuf-c",
+        "git:esp-idf/components/spiffs/spiffs",
+        "git:esp-idf/components/unity/unity"
+      ]
+    },
+    {
+      "ref": "source:qemu",
+      "dependsOn": [
+        "artifact:ESP32 ROM",
+        "artifact:qemu-system-xtensa",
+        "overlay:esp32_gpio.c",
+        "overlay:esp32_gpio.h",
+        "overlay:sensehub_gpio_core.h",
+        "qemu-subproject:berkeley-softfloat-3",
+        "qemu-subproject:berkeley-testfloat-3",
+        "qemu-subproject:dtc",
+        "qemu-subproject:keycodemapdb"
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "sensehub:emulator-build-environment"
+      ]
+    }
+  ]
+}

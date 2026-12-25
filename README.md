@@ -10,6 +10,12 @@ Companion artifact for bench sensing: ESP32 firmware plus host-side analysis.
   analysis, LPC formants. `cargo test` is the verification.
 - `docs/` — protocol, 37-module kit mapping, sensing-hub chapter outline, and
   [formant ridge tracking research](docs/formant-ridge-research.md).
+- `emulator/` — [Espressif QEMU digital GPIO overlay and baseband burst lab](emulator/README.md):
+  input stimulus, output observation, bounded packet queues and ideal-wire loopback.
+  Host tests and real-QEMU GPIO/ESP-IDF guest burst loopback pass.
+  [Pinned toolchains and CycloneDX build SBOM](emulator/toolchains/README.md)
+  record the private installation, sources, versions and checksums.
+  No RF transmission or radio-range simulation.
 
 Spectrum/cepstrum marker toggles, musical labels, and selectable hover details
 are captured in [display controls](docs/display-controls.md).
@@ -59,6 +65,22 @@ Frog discovers `dsp` as the nested Rust unit and exposes repository-level
 and a separate compile/hardware verification ceremony.
 
 ## Research direction
+
+The [portable Rust radio implementation plan](docs/radio-implementation-plan.md)
+covers voice FM, audio-FSK over FM and direct-FSK packets on classic ESP32,
+Linux-first Tauri and secondary Android/Tauri. Its
+[crate assessment](docs/radio-crate-assessment.md) distinguishes adoption
+candidates, OSS contribution work and hardware/version gates. These are plans,
+not implemented radio or Tauri support.
+
+The plan also covers [chapter extensions](docs/radio-implementation-plan.md#8-book-extensions-keep-the-nine-chapter-teaching-spine),
+[migration to ragbaz meta typesetting](docs/radio-implementation-plan.md#9-move-book-rendering-to-ragbaz-meta-typesetting)
+and [effort estimates](docs/radio-implementation-plan.md#10-effort-estimate-and-delivery-order).
+The current book publisher stays available until migration parity is verified.
+[Parallel delivery and AI orchestration](docs/radio-implementation-plan.md#11-parallel-delivery-and-ai-orchestration)
+define dependency waves, exclusive ownership, evidence handoffs and integration gates.
+[Android↔ESP32 full-duplex Bluetooth streaming](docs/radio-implementation-plan.md#12-android-tauri--classic-esp32-full-duplex-bluetooth-streaming)
+is an additional planned Classic SPP/RFCOMM track, distinct from full-duplex RF.
 
 The current proposal is bounded-band local evidence followed by gap-aware
 trajectory decoding. Gaussian power and magnitude scores, L1/Huber continuity,

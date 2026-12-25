@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "platform": "linux-amd64",
+  "target": "esp32",
+  "qemu": {
+    "url": "https://github.com/espressif/qemu.git",
+    "revision": "febae182e132e4055529be423a818225ebddaa3a",
+    "version": "9.2.2",
+    "configure": [
+      "--target-list=xtensa-softmmu", "--disable-werror", "--disable-docs",
+      "--disable-gtk", "--disable-sdl", "--disable-opengl", "--disable-vnc",
+      "--disable-curl", "--disable-gnutls", "--enable-slirp", "--enable-gcrypt",
+      "--disable-tools", "--disable-plugins", "--extra-cflags=-Wno-error=discarded-qualifiers"
+    ]
+  },
+  "esp-idf": {
+    "url": "https://github.com/espressif/esp-idf.git",
+    "tag": "v5.5.1",
+    "revision": "fcae32885b0296b32044cb99ecbdc50d98dddb83"
+  },
+  "python": "3.12.12",
+  "bootstrapPackages": ["pip==25.3", "cmake==3.30.9", "ninja==1.13.0", "virtualenv==20.35.3", "jsonschema==4.25.1"],
+  "hostDependencyMode": "extract checksum-verified Debian archives into a private prefix; do not install or upgrade system packages",
+  "buildParallelism": 2
+}

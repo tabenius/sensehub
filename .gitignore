@@ -3,6 +3,9 @@
 **/node_modules/
 **/__pycache__/
 ui/vendor/
+emulator/firmware/build/
+emulator/firmware/sdkconfig
+emulator/firmware/sdkconfig.old
 
 # Local credentials and machine-specific configuration.
 .env
